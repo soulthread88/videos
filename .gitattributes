@@ -112,3 +112,4 @@ novel/ep10/platform_ko/epic_fury_ep10_shorts_pc_ko.mp4 filter=lfs diff=lfs merge
 novel/ep10/platform_en/epic_fury_ep10_shorts_pc_en.mp4 filter=lfs diff=lfs merge=lfs -text
 novel/ep10/platform_jp/epic_fury_ep10_shorts_pc_jp.mp4 filter=lfs diff=lfs merge=lfs -text
 news/111326/kind_111326_kr_longform_16x9_4k.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_kr_longform.mp4 filter=lfs diff=lfs merge=lfs -text
