@@ -1,0 +1,242 @@
+{
+ "intro": {
+  "query": "seoul skyline day",
+  "kind": "related",
+  "user": "FREE VIDEO HAPPY",
+  "page": "https://www.pexels.com/video/trains-crossing-a-railway-bridge-over-han-river-in-korea-12079562/",
+  "src": "https://videos.pexels.com/video-files/12079562/12079562-hd_1920_1080_30fps.mp4",
+  "dur": 36
+ },
+ "focus": {
+  "query": "seoul city traffic",
+  "kind": "related",
+  "user": "Paul Bill",
+  "page": "https://www.pexels.com/video/busy-urban-street-with-public-buses-and-cars-31801685/",
+  "src": "https://videos.pexels.com/video-files/31801685/13548780_1920_1080_24fps.mp4",
+  "dur": 14
+ },
+ "hero": {
+  "query": "seoul aerial daytime",
+  "kind": "korea-landmark",
+  "user": "Jong Ho CHA",
+  "page": "https://www.pexels.com/video/scenic-aerial-view-of-seoul-cityscape-30605452/",
+  "src": "https://videos.pexels.com/video-files/30605452/13103991_1920_1080_30fps.mp4",
+  "dur": 47
+ },
+ "side02": {
+  "query": "gyeongbokgung palace seoul",
+  "kind": "related",
+  "user": "FREE VIDEO HAPPY",
+  "page": "https://www.pexels.com/video/traditional-korean-temple-courtyard-view-40398766/",
+  "src": "https://videos.pexels.com/video-files/40398766/17261178_1920_1080_30fps.mp4",
+  "dur": 12
+ },
+ "side03": {
+  "query": "seoul aerial day",
+  "kind": "korea-landmark",
+  "user": "PUWOOK Kwak",
+  "page": "https://www.pexels.com/video/stunning-aerial-view-of-modern-cityscape-32986074/",
+  "src": "https://videos.pexels.com/video-files/32986074/14058226_1920_1080_60fps.mp4",
+  "dur": 12
+ },
+ "news04": {
+  "query": "factory production line",
+  "kind": "related",
+  "user": "Usman AbdulrasheedGambo",
+  "page": "https://www.pexels.com/video/industrial-fabric-production-process-from-above-32268481/",
+  "src": "https://videos.pexels.com/video-files/32268481/13762728_1920_1080_60fps.mp4",
+  "dur": 18
+ },
+ "news05": {
+  "query": "reservoir dam water",
+  "kind": "related",
+  "user": "CESAR CASANOVA",
+  "page": "https://www.pexels.com/video/embalse-montana-20181924/",
+  "src": "https://videos.pexels.com/video-files/20181924/20181924-hd_1920_1080_30fps.mp4",
+  "dur": 10
+ },
+ "news06": {
+  "query": "elderly couple walking park",
+  "kind": "related",
+  "user": "Celeste 2305",
+  "page": "https://www.pexels.com/video/morning-life-in-vietnam-26753905/",
+  "src": "https://videos.pexels.com/video-files/26753905/12000210_1920_1080_25fps.mp4",
+  "dur": 11
+ },
+ "news07": {
+  "query": "students exam classroom",
+  "kind": "related",
+  "user": "RDNE Stock project",
+  "page": "https://www.pexels.com/video/students-cheating-during-an-exam-7092081/",
+  "src": "https://videos.pexels.com/video-files/7092081/7092081-hd_1920_1080_30fps.mp4",
+  "dur": 22
+ },
+ "news08": {
+  "query": "smartphone hand city",
+  "kind": "related",
+  "user": "Artem Podrez",
+  "page": "https://www.pexels.com/video/person-holding-mobile-phone-6278830/",
+  "src": "https://videos.pexels.com/video-files/6278830/6278830-hd_1920_1080_30fps.mp4",
+  "dur": 13
+ },
+ "news09": {
+  "query": "laboratory bright white",
+  "kind": "related",
+  "user": "Ron Lach",
+  "page": "https://www.pexels.com/video/a-hand-pouring-a-powder-in-an-erlenmeyer-flask-with-liquid-10189160/",
+  "src": "https://videos.pexels.com/video-files/10189160/10189160-hd_1920_1080_25fps.mp4",
+  "dur": 52
+ },
+ "news10": {
+  "query": "geneva fountain",
+  "kind": "related",
+  "user": "Mahir Abbas",
+  "page": "https://www.pexels.com/video/drone-footage-of-a-water-fountain-on-geneva-lake-10890148/",
+  "src": "https://videos.pexels.com/video-files/10890148/10890148-hd_2048_1080_30fps.mp4",
+  "dur": 18
+ },
+ "issue01": {
+  "query": "justice scales",
+  "kind": "related",
+  "user": "Sora Shimazaki",
+  "page": "https://www.pexels.com/video/scale-of-justice-5636967/",
+  "src": "https://videos.pexels.com/video-files/5636967/5636967-hd_1920_1080_24fps.mp4",
+  "dur": 10
+ },
+ "issue02": {
+  "query": "korea city daytime aerial",
+  "kind": "korea-landmark",
+  "user": "FREE VIDEO HAPPY",
+  "page": "https://www.pexels.com/video/bustling-seoul-city-intersection-on-a-sunny-day-37971704/",
+  "src": "https://videos.pexels.com/video-files/37971704/16112923_1920_1080_30fps.mp4",
+  "dur": 19
+ },
+ "issue03": {
+  "query": "korean traditional market",
+  "kind": "related",
+  "user": "Astrella Visuals",
+  "page": "https://www.pexels.com/video/exploring-korean-street-food-delights-40352939/",
+  "src": "https://videos.pexels.com/video-files/40352939/17241129_1920_1080_24fps.mp4",
+  "dur": 11
+ },
+ "issue04": {
+  "query": "university campus korea",
+  "kind": "related",
+  "user": "Beautiful Life",
+  "page": "https://www.pexels.com/video/aerial-view-of-gwangju-university-campus-28803175/",
+  "src": "https://videos.pexels.com/video-files/28803175/12482050_1920_1080_60fps.mp4",
+  "dur": 28
+ },
+ "issue05": {
+  "query": "seoul han river",
+  "kind": "related",
+  "user": "vignesh srivatsav",
+  "page": "https://www.pexels.com/video/aerial-view-of-seoul-s-riverside-at-sunset-38259254/",
+  "src": "https://videos.pexels.com/video-files/38259254/16244746_1920_1080_30fps.mp4",
+  "dur": 24
+ },
+ "tradition": {
+  "query": "snow village winter",
+  "kind": "related",
+  "user": "光曦 刘",
+  "page": "https://www.pexels.com/video/village-in-valley-in-winter-14461056/",
+  "src": "https://videos.pexels.com/video-files/14461056/14461056-hd_1920_1080_30fps.mp4",
+  "dur": 14
+ },
+ "factcheck": {
+  "query": "newspaper reading",
+  "kind": "related",
+  "user": "MART  PRODUCTION",
+  "page": "https://www.pexels.com/video/a-man-reading-newspaper-7263305/",
+  "src": "https://videos.pexels.com/video-files/7263305/7263305-hd_1920_1080_25fps.mp4",
+  "dur": 19
+ },
+ "historytoday": {
+  "query": "washington dc capitol",
+  "kind": "related",
+  "user": "In Old News LLC",
+  "page": "https://www.pexels.com/video/iconic-view-of-the-us-capitol-building-29188237/",
+  "src": "https://videos.pexels.com/video-files/29188237/12603730_1920_1080_30fps.mp4",
+  "dur": 20
+ },
+ "hidden": {
+  "query": "korea countryside landscape",
+  "kind": "related",
+  "user": "Zimin Ryu",
+  "page": "https://www.pexels.com/video/scenic-river-valley-in-autumn-landscape-29324605/",
+  "src": "https://videos.pexels.com/video-files/29324605/12641260_1920_1080_30fps.mp4",
+  "dur": 31
+ },
+ "spotlight": {
+  "query": "korea palace",
+  "kind": "korea-landmark",
+  "user": "FREE VIDEO HAPPY",
+  "page": "https://www.pexels.com/video/explore-changdeokgung-palace-courtyard-40156296/",
+  "src": "https://videos.pexels.com/video-files/40156296/17151737_1920_1080_30fps.mp4",
+  "dur": 10
+ },
+ "world1": {
+  "query": "ocean aerial ship",
+  "kind": "related",
+  "user": "Seven Seil",
+  "page": "https://www.pexels.com/video/a-boat-traveling-through-the-ocean-16992795/",
+  "src": "https://videos.pexels.com/video-files/16992795/16992795-hd_1920_1080_30fps.mp4",
+  "dur": 20
+ },
+ "world2": {
+  "query": "europe flags wind",
+  "kind": "related",
+  "user": "Cam Sykes",
+  "page": "https://www.pexels.com/video/multinational-flags-on-wind-12174924/",
+  "src": "https://videos.pexels.com/video-files/12174924/12174924-hd_1920_1080_30fps.mp4",
+  "dur": 22
+ },
+ "world3": {
+  "query": "shanghai skyline",
+  "kind": "related",
+  "user": "YAUHENI ZAITSAU",
+  "page": "https://www.pexels.com/video/view-of-the-buildings-in-shanghai-6170355/",
+  "src": "https://videos.pexels.com/video-files/6170355/6170355-hd_1280_720_30fps.mp4",
+  "dur": 12
+ },
+ "world4": {
+  "query": "library books",
+  "kind": "related",
+  "user": "cottonbro studio",
+  "page": "https://www.pexels.com/video/a-woman-carrying-books-down-the-stairs-6334047/",
+  "src": "https://videos.pexels.com/video-files/6334047/6334047-hd_2048_1080_25fps.mp4",
+  "dur": 12
+ },
+ "world5": {
+  "query": "africa market street",
+  "kind": "related",
+  "user": "In Old News LLC",
+  "page": "https://www.pexels.com/video/a-crowded-open-air-marketplace-in-addis-ababa-ethiopia-15613515/",
+  "src": "https://videos.pexels.com/video-files/15613515/15613515-hd_1920_1080_30fps.mp4",
+  "dur": 13
+ },
+ "world6": {
+  "query": "marathon runners",
+  "kind": "related",
+  "user": "Paolo Rossa",
+  "page": "https://www.pexels.com/video/energetic-street-marathon-in-urban-setting-28569519/",
+  "src": "https://videos.pexels.com/video-files/28569519/12422371_1920_1080_25fps.mp4",
+  "dur": 8
+ },
+ "faq": {
+  "query": "seoul namsan tower",
+  "kind": "related",
+  "user": "Giang",
+  "page": "https://www.pexels.com/video/time-lapse-video-of-a-transmission-tower-7197881/",
+  "src": "https://videos.pexels.com/video-files/7197881/7197881-hd_1920_1080_30fps.mp4",
+  "dur": 25
+ },
+ "cta": {
+  "query": "korea mountain sunrise",
+  "kind": "related",
+  "user": "정규송 Nui MALAMA",
+  "page": "https://www.pexels.com/video/serene-cityscape-at-sunset-with-mountains-41136436/",
+  "src": "https://videos.pexels.com/video-files/41136436/17615077_1920_1080_30fps.mp4",
+  "dur": 12
+ }
+}
