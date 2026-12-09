@@ -1,0 +1,383 @@
+1
+00:00:01,500 --> 00:00:03,171
+Hi, this is KIND News.
+
+2
+00:00:03,171 --> 00:00:04,853
+Here's Korea in three minutes:
+
+3
+00:00:04,853 --> 00:00:06,423
+the top stories from Monday,
+
+4
+00:00:06,423 --> 00:00:07,880
+December 7, one at a time.
+
+5
+00:00:07,880 --> 00:00:09,565
+First, a fight between Korea's
+
+6
+00:00:09,565 --> 00:00:10,970
+lawmakers and its courts.
+
+7
+00:00:10,970 --> 00:00:12,627
+Judges in Seoul are publicly
+
+8
+00:00:12,627 --> 00:00:14,165
+pushing back on the ruling
+
+9
+00:00:14,165 --> 00:00:16,118
+party's push to impeach the Chief
+
+10
+00:00:16,118 --> 00:00:17,242
+Justice, Jo Heedae.
+
+11
+00:00:17,242 --> 00:00:19,148
+Two judges' councils, with 49
+
+12
+00:00:19,148 --> 00:00:20,791
+and 52 votes, called it a
+
+13
+00:00:20,791 --> 00:00:22,500
+political attempt to shake
+
+14
+00:00:22,500 --> 00:00:23,946
+judicial independence.
+
+15
+00:00:23,946 --> 00:00:25,599
+The Democratic Party says it will
+
+16
+00:00:25,599 --> 00:00:27,102
+still report the motion to its
+
+17
+00:00:27,102 --> 00:00:28,305
+lawmakers on December 8.
+
+18
+00:00:28,305 --> 00:00:30,410
+Next, one of the world's biggest
+
+19
+00:00:30,410 --> 00:00:32,251
+EV-battery makers, LG Energy
+
+20
+00:00:32,251 --> 00:00:34,356
+Solution, was hit by a suspected
+
+21
+00:00:34,356 --> 00:00:35,540
+ransomware attack.
+
+22
+00:00:35,540 --> 00:00:37,246
+It shut down 15 plants in
+
+23
+00:00:37,246 --> 00:00:38,611
+6 countries at once.
+
+24
+00:00:38,611 --> 00:00:40,707
+About 32 hours later, its U.S.
+
+25
+00:00:40,707 --> 00:00:42,593
+plants restarted first, and
+
+26
+00:00:42,593 --> 00:00:44,549
+13 of the 15 sites were back
+
+27
+00:00:44,549 --> 00:00:45,528
+by December 8.
+
+28
+00:00:45,528 --> 00:00:47,059
+The company says the malware
+
+29
+00:00:47,059 --> 00:00:48,755
+never actually ran, and no data
+
+30
+00:00:48,755 --> 00:00:49,903
+theft has been found.
+
+31
+00:00:49,903 --> 00:00:51,594
+Next, Korea is reworking its
+
+32
+00:00:51,594 --> 00:00:53,527
+Basic Pension, a monthly payment
+
+33
+00:00:53,527 --> 00:00:54,251
+for seniors.
+
+34
+00:00:54,251 --> 00:00:56,503
+Right now, people 65 and older in
+
+35
+00:00:56,503 --> 00:00:58,618
+the bottom 70 percent by income
+
+36
+00:00:58,618 --> 00:01:00,391
+all get about 350,000 won.
+
+37
+00:01:00,391 --> 00:01:01,945
+Starting next year, the
+
+38
+00:01:01,945 --> 00:01:04,175
+lowest-income 30 percent will get
+
+39
+00:01:04,175 --> 00:01:06,540
+380,000 won, a raise of 30,000 won.
+
+40
+00:01:06,540 --> 00:01:08,443
+A key committee passed the bill
+
+41
+00:01:08,443 --> 00:01:10,346
+with support from both parties.
+
+42
+00:01:10,346 --> 00:01:11,903
+Here's one for the AI era.
+
+43
+00:01:11,903 --> 00:01:13,555
+Everyone taking a public-sector
+
+44
+00:01:13,555 --> 00:01:15,099
+job exam in Korea will now go
+
+45
+00:01:15,099 --> 00:01:16,431
+through a metal detector.
+
+46
+00:01:16,431 --> 00:01:18,091
+Phones, smartwatches and smart
+
+47
+00:01:18,091 --> 00:01:19,641
+glasses get collected at the
+
+48
+00:01:19,641 --> 00:01:21,247
+door, and Wi-Fi and Bluetooth
+
+49
+00:01:21,247 --> 00:01:22,797
+signals are monitored during
+
+50
+00:01:22,797 --> 00:01:23,295
+the test.
+
+51
+00:01:23,295 --> 00:01:25,151
+In the Middle East and Africa,
+
+52
+00:01:25,151 --> 00:01:26,883
+smartphone shipments fell 25
+
+53
+00:01:26,883 --> 00:01:28,182
+percent, according to
+
+54
+00:01:28,182 --> 00:01:29,543
+Counterpoint Research.
+
+55
+00:01:29,543 --> 00:01:30,991
+But Samsung only slipped
+
+56
+00:01:30,991 --> 00:01:32,680
+5 percent and grew its share
+
+57
+00:01:32,680 --> 00:01:33,525
+to 34 percent.
+
+58
+00:01:33,525 --> 00:01:35,109
+That means one in three phones
+
+59
+00:01:35,109 --> 00:01:36,588
+sold there is now a Samsung.
+
+60
+00:01:36,588 --> 00:01:38,264
+And 133 countries, including
+
+61
+00:01:38,264 --> 00:01:40,060
+South Korea, have now backed a
+
+62
+00:01:40,060 --> 00:01:42,096
+pledge to respect the laws of war.
+
+63
+00:01:42,096 --> 00:01:43,612
+Red lines were projected on
+
+64
+00:01:43,612 --> 00:01:45,353
+landmarks like the Broken Chair
+
+65
+00:01:45,353 --> 00:01:47,094
+in Geneva: even war has limits.
+
+66
+00:01:47,094 --> 00:01:48,396
+Around the world now.
+
+67
+00:01:48,396 --> 00:01:50,347
+Malaysia has restarted the
+
+68
+00:01:50,347 --> 00:01:52,599
+search for Flight MH370, which
+
+69
+00:01:52,599 --> 00:01:54,550
+vanished 12 years ago with
+
+70
+00:01:54,550 --> 00:01:55,901
+239 people aboard.
+
+71
+00:01:55,901 --> 00:01:57,918
+The Boeing 777 disappeared
+
+72
+00:01:57,918 --> 00:02:00,091
+on its way from Kuala Lumpur
+
+73
+00:02:00,091 --> 00:02:01,565
+to Beijing in 2014.
+
+74
+00:02:01,565 --> 00:02:03,190
+A deep-sea ship will comb the
+
+75
+00:02:03,190 --> 00:02:05,095
+southern Indian Ocean for 60 days.
+
+76
+00:02:05,095 --> 00:02:06,710
+For Potter fans: HBO Max's
+
+77
+00:02:06,710 --> 00:02:08,511
+Harry Potter series premieres
+
+78
+00:02:08,511 --> 00:02:09,566
+on Christmas Day.
+
+79
+00:02:09,566 --> 00:02:11,229
+Season one has eight episodes,
+
+80
+00:02:11,229 --> 00:02:12,725
+about eight hours, covering
+
+81
+00:02:12,725 --> 00:02:14,443
+Harry's first year at Hogwarts.
+
+82
+00:02:14,443 --> 00:02:15,909
+And finally, freak winter
+
+83
+00:02:15,909 --> 00:02:16,848
+weather in Asia.
+
+84
+00:02:16,848 --> 00:02:18,708
+Japan's Naha Marathon in Okinawa
+
+85
+00:02:18,708 --> 00:02:20,510
+was stopped by heat, a first in
+
+86
+00:02:20,510 --> 00:02:21,672
+its 40-year history.
+
+87
+00:02:21,672 --> 00:02:23,387
+Heavy rain in Kyushu canceled
+
+88
+00:02:23,387 --> 00:02:24,866
+the Fukuoka International
+
+89
+00:02:24,866 --> 00:02:26,581
+Marathon, and Shanghai hit 88
+
+90
+00:02:26,581 --> 00:02:27,705
+degrees Fahrenheit.
+
+91
+00:02:27,705 --> 00:02:28,916
+That's all for today.
+
+92
+00:02:28,916 --> 00:02:30,809
+If this helped, please subscribe,
+
+93
+00:02:30,809 --> 00:02:31,956
+hit like and turn on
+
+94
+00:02:31,956 --> 00:02:32,760
+notifications.
+
+95
+00:02:32,760 --> 00:02:34,389
+This was KIND News. Thanks
+
+96
+00:02:34,389 --> 00:02:35,204
+for watching.

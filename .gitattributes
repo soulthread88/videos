@@ -115,3 +115,9 @@ news/111326/kind_111326_kr_longform_16x9_4k.mp4 filter=lfs diff=lfs merge=lfs -t
 news/120826/kind_120826_kr_longform.mp4 filter=lfs diff=lfs merge=lfs -text
 news/120826/kind_120826_kr_shorts.mp4 filter=lfs diff=lfs merge=lfs -text
 news/120826/kind_120826_kr_threads.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_en_shorts.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_en_threads.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_en_longform.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_jp_shorts.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_jp_threads.mp4 filter=lfs diff=lfs merge=lfs -text
+news/120826/kind_120826_jp_longform.mp4 filter=lfs diff=lfs merge=lfs -text

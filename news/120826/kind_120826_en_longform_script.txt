@@ -1,0 +1,154 @@
+Hi, this is KIND News.
+Today is Tuesday, December 8.
+Here are Korea's top stories from Monday, December 7: ten news stories, five key issues and the world, one by one.
+Where opinions split, we'll give you both sides.
+First, today's focus.
+On Dec. 7, three pillars of Korean society were tested at once.
+The courts publicly pushed back on the push to impeach the Chief Justice, lawmakers reshaped the Basic Pension to give "more to those who need it most," and a flagship battery maker restarted factories worldwide after a cyberattack knocked them offline.
+Story number one.
+Judges at the Seoul Central District Court — the country's largest trial court — publicly came out on Dec. 7 against the ruling party's push to impeach Chief Justice Jo Heedae, calling it "a political attempt that shakes judicial independence at its roots."
+The senior judges' council adopted its statement with 49 votes among 80 attending (out of 156 members); the single-bench judges' council passed its own with 52 of 68 attending (out of 98).
+A national meeting of court presidents had already voiced the same concern.
+The Democratic Party of Korea has made the impeachment its official party line and wants it done before year-end; it says it will livestream the report on the motion at its Dec. 8 caucus.
+Opinions are divided.
+Supporters of impeachment — the Democratic Party — cite the Supreme Court's response during the Dec. 3, 2024 martial-law crisis, the Chief Justice's expense spending and his refusal to take a witness oath at the National Assembly, calling it "the check on power the Constitution gives lawmakers."
+Opponents — the judges' councils, the opposition People Power Party and some constitutional scholars — say there's no solid evidence the grounds are serious enough to impeach, and that a vote alone would suspend him from duty and put pressure on individual trials.
+A quick explainer.
+Impeachment motion: the National Assembly's request that the Constitutional Court remove a senior official.
+Story number two.
+President Lee Jaemyung hosted 13 four-term Democratic Party lawmakers — including party leader Kim Minseok and former leader Jung Chungrae — for dinner at Cheong Wa Dae on Dec. 7.
+According to senior presidential secretary Choi Inho, Jung demanded an apology over the so-called "half-self-immolation" remark and a promise it won't happen again, and Kim accepted.
+Lee thanked lawmakers for passing the budget on time and urged them to "move past black-and-white thinking and act like a governing party."
+Story number three.
+The People Power Party called on Dec. 7 for Interior and Safety Minister nominee Han Junho to step aside, questioning how he listed his education and career and some past remarks.
+For National Intelligence Service director nominee Kang Kumsil, it raised questions about her security views, past legal work and possible family conflicts of interest.
+The nominees are expected to answer at their confirmation hearings; the allegations remain unverified claims for now.
+Story number four.
+LG Energy Solution, one of the world's biggest EV-battery makers, halted production at all 15 sites in six countries in the early hours of Dec. 6 after a cyberattack believed to be ransomware.
+It cut off its networks at home and abroad right away and reported the incident to the Korea Internet & Security Agency (KISA).
+About 32 hours later, by 3 p.m. on Dec. 7, seven U.S. plants were back online, rising to 10 by 10 p.m. The remaining sites — including Ochang in Korea and plants in Canada, Indonesia and China — will restart after safety checks.
+The company says "the malware never actually ran and there's no sign of data theft."
+Opinions are divided.
+Some call it a model response: cutting the network fast and restarting in stages kept the damage from spreading, and going public and reporting to authorities right away earned credit.
+Critics say the fact that factories worldwide went down all at once exposes weak security design across the production network.
+Analysts worry a longer outage could hit sales, including energy storage systems (ESS).
+A quick explainer.
+Ransomware: malware that encrypts systems and demands money to unlock them.
+ESS: energy storage system — large battery installations that store power and release it when needed.
+Story number five.
+Around 2:50 p.m. on Dec. 7, heavy rain caused a spillway retaining wall to collapse at the Hoedong Reservoir in Yeongdeok County, North Gyeongsang Province.
+At about 6:40 p.m. the county sent emergency text alerts telling residents of Hoe 2-ri and 3-ri to move to the Namjeong senior center.
+Prime Minister Han Sungsook told the interior ministry, the provincial government and the county to evacuate at-risk residents quickly, and ordered the agriculture ministry and the Korea Rural Community Corporation to shore up the site and manage it closely.
+Fire and police agencies were asked to pre-position crews and equipment and keep night-shift workers safe.
+A quick explainer.
+Spillway: a channel that safely carries overflow out of a reservoir.
+Story number six.
+The National Assembly's health and welfare committee on Dec. 7 approved, with support from both parties, a bill splitting the Basic Pension — a flat ₩350,000-a-month benefit for people 65 and older in the bottom 70% by income — into three tiers.
+Starting next year, the lowest 30% would get ₩380,000 (up ₩30,000), the 30–45% bracket ₩359,000 (adjusted for inflation) and the 45–70% bracket ₩350,000.
+The cut for low-income couples who both receive it drops from 20% to 10%.
+The same day, a bill raising the basic child allowance for kids under 13 to at least ₩200,000 a month also passed.
+Opinions are divided.
+Supporters call it smarter targeting: more help for the seniors who struggle most, cutting elderly poverty.
+Easing the couple reduction also boosts real income.
+Others say lawmakers still need to show the plan is fair to seniors near the bracket cutoffs, that income math won't get too complicated, and that long-term costs are covered.
+A quick explainer.
+Basic Pension: a tax-funded income benefit for older Koreans, separate from the National Pension (Korea's version of Social Security).
+Couple reduction: a rule that trims each spouse's payment when both receive it.
+Story number seven.
+Under guidelines released by the Ministry of Economy and Finance on Dec. 7, every candidate sitting a public-institution hiring exam will be screened with a metal detector.
+The goal: stop cheating with artificial-intelligence (AI) gadgets like smart glasses.
+Phones, smartwatches and smart glasses get collected at the door, and Wi-Fi and Bluetooth signals are monitored during the test.
+Scores are checked for anomalies before final offers, and answer sheets are kept permanently.
+Opinions are divided.
+Fair hiring is the foundation of trust in public institutions, and rules need to get ahead of the tech, supporters say.
+Critics say screening everyone can feel stressful and invasive, and that clear rules are needed for people using medical devices such as hearing aids.
+A quick explainer.
+Smart glasses: eyewear with a built-in camera and mic that can snap photos or ask an AI questions and read back the answers.
+Story number eight.
+Smartphone shipments in the Middle East and Africa fell 25% year over year in the third quarter — the steepest drop on record — as a memory-chip shortage hit the market, according to Counterpoint Research.
+Samsung Electronics held its decline to 5% and lifted its share 8 percentage points to 34%.
+Apple also rose, to 9%, giving the two a combined 43%.
+Xiaomi and Transsion (maker of Tecno phones) fell more sharply.
+Opinions are divided.
+Analysts say that when getting parts is the real competition, the big makers' supply-chain muscle shows.
+Others caution that with the whole market down by a quarter, a bigger share doesn't automatically mean better earnings.
+A quick explainer.
+Market share: one company's slice of total sales (shipments).
+Shipments: units sent from factories into stores and distribution.
+Story number nine.
+The Ministry of Science and ICT said Dec. 7 it picked seven companies — including Dynamic Industry, Deep I and Howat — as "Rising Stars," and two, Curebus and Blue Tile Lab, as "Stars."
+Seven more, including Kolmar BNH, Sugentech and RNOmics, will join the regional research ecosystem as "honorary" research-institute companies even though public labs now own less than 10% of them.
+As of late November, 1,389 such companies were operating across 19 special R&D zones.
+Opinions are divided.
+Step-by-step help that turns public research into startups and investment is seen as an effective way to commercialize technology.
+Others note the winners are barely 1% of the total, so support stays concentrated and does little to close regional gaps.
+A quick explainer.
+Research-institute company: a startup a university or government research institute launches by investing its own technology, set up inside a special R&D zone.
+Story number ten.
+On Dec. 6 local time, red lines symbolizing international humanitarian law (IHL) were projected onto landmarks including the Amman Citadel in Jordan and the "Broken Chair" sculpture in Geneva.
+The message: even in war, some lines — like attacking civilians — must never be crossed.
+A high-level meeting of the "Global Initiative to Galvanize Political Commitment to International Humanitarian Law" was held near Jordan's Dead Sea on Dec. 7.
+So far 133 countries have joined; South Korea signed on in August.
+Opinions are divided.
+The more countries publicly commit to the rules, the more diplomatic pressure falls on the parties to a conflict, supporters say.
+Skeptics point out that the declaration isn't legally binding, so it remains to be seen whether it actually protects civilians on the battlefield.
+A quick explainer.
+International humanitarian law: the global rules that protect civilians, the wounded and prisoners even in wartime — the Geneva Conventions are the best known.
+Now let's dig into the key issues.
+Key issue one: Judicial independence.
+Lawmakers' power to impeach and judges' independence are both guaranteed by the Constitution.
+The real questions here are how serious the grounds are and how an impeachment would affect ongoing trials.
+Backers talk about checks and balances; the courts talk about independence.
+Key issue two: Supply-chain security.
+The LG Energy Solution case shows that a production shutdown can hurt more than a data leak.
+The more plant equipment is linked to office networks, the greater the risk that one breach spreads to factories around the world.
+In supply-chain-critical industries like batteries and chips, network segmentation, backups and recovery drills are becoming part of what makes a company competitive.
+Key issue three: Retirement income.
+Since it launched in 2014, the Basic Pension has paid the same amount to the bottom 70%.
+This reform changes course by adding ₩30,000 for the lowest 30%.
+It still needs a floor vote and implementing rules, and what each person actually receives depends on how their income is assessed.
+Key issue four: AI and fairness.
+With generative AI now in everyone's pocket, the way we test people is itself being tested.
+Metal detectors and signal monitoring are today's shield, but devices keep getting smaller.
+Longer term, there's a growing conversation about fewer memorization questions and more interviews, hands-on tests and project-based assessments.
+Key issue five: Inside the ruling camp.
+The president personally meeting the party leader and the former leader separately for 80 minutes signals he takes the internal rift seriously.
+They agreed to work together on jobs, housing and inequality, but whether the apology and the no-repeat promise hold up will only become clear in how the party is run from here.
+Korean traditions.
+Dec. 7 was Daeseol, the 21st of the 24 solar terms.
+People used to say that "lots of snow on Daeseol means a good harvest next year," because a thick blanket of snow kept the winter barley from freezing.
+Fact check.
+Posts online claim the attack leaked massive amounts of data.
+Based on the company's statements, here's what's confirmed : ① operations stopped at 15 sites in 6 countries, ② networks were cut and the incident reported to KISA, ③ plants are restarting in stages.
+This day in history.
+On this day 39 years ago, President Ronald Reagan and Soviet leader Mikhail Gorbachev signed the Intermediate-Range Nuclear Forces (INF) Treaty in Washington, agreeing to scrap every ground-launched missile with a range of 500 to 5,500 km.
+It was the first Cold War deal to eliminate an entire class of nuclear weapons.
+Hidden Korea.
+A large share of the world's dolmens are on the Korean Peninsula, and hundreds of them stand together around Jungnim-ri and Dosan-ri in Gochang, North Jeolla Province.
+In 2000 the site joined UNESCO's World Heritage list along with the dolmens of Hwasun and Ganghwa.
+Spotlight, culture.
+A special screening of "Still Shining" (Korean title: Yeojeonhi Chanranhage), director Song Ilgon's film about the lives of survivors of the Japanese military's wartime sexual slavery (the so-called "comfort women"), was held at the National Assembly office building on Dec. 7.
+First Lady Kim Hyekyung attended and said she hopes "the survivors' stories stay in everyone's memory," and lead actor Kim Hyeja said "the more painful the history, the more we must not forget it."
+Now, the world.
+Malaysia's Ministry of Transport said it resumed the sea search for missing Malaysia Airlines Flight MH370 on Dec. 6.
+A deep-sea survey ship will comb the most likely area of the southern Indian Ocean for a total of 60 days.
+Europe.
+Kaja Kallas, the European Union's High Representative for Foreign Affairs and Security Policy, said on a British podcast on Dec. 7 that Jared Kushner, who is involved in the Ukraine peace talks, "buys into Russia's narrative."
+Kallas stressed that lifting sanctions and the fate of frozen Russian assets are Europe's call, and that Europe must be part of any deal to end the war.
+China.
+The Chinese Communist Party's Central Committee appointed Vice Premier Zhang Guoqing as Shanghai's new party secretary, 13 days after his predecessor Chen Jining was placed under investigation for "serious violations of discipline and law."
+Zhang will keep his vice-premier post.
+UK culture.
+Warner Bros. Discovery's HBO Max will release its "Harry Potter" series, based on J.K. Rowling's books, on Dec. 25.
+Season 1 runs eight episodes — about eight hours — and covers Harry's first year at Hogwarts.
+Africa.
+In Gambia's Dec. 5 presidential election, President Adama Barrow, 61, won a third term with 39.3% of the vote.
+Runner-up Ousainou Darboe took 34.5%.
+Asia climate.
+Japan's Naha Marathon in Okinawa was halted on Dec. 6 because of the heat — a first in its 40-year history.
+More than 250 mm (about 10 inches) of rain fell on northern Kyushu from Dec. 5 to 7, forcing the Fukuoka International Marathon to be canceled.
+We've put five frequently asked questions on screen and in the newsletter.
+To check your Basic Pension bracket, ask your local community center or the National Pension Service.
+If today's news helped, please subscribe, hit like and turn on notifications.
+Share it with family and friends.
+This was KIND News. Thanks for watching.

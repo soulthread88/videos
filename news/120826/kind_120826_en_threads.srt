@@ -1,0 +1,519 @@
+1
+00:00:01,500 --> 00:00:03,171
+Hi, this is KIND News.
+
+2
+00:00:03,171 --> 00:00:05,566
+Here are Korea's must-know stories from
+
+3
+00:00:05,566 --> 00:00:07,961
+Monday, December 7, one at a time, with
+
+4
+00:00:07,961 --> 00:00:09,926
+both sides where opinions split.
+
+5
+00:00:09,926 --> 00:00:11,611
+First, a fight between Korea's
+
+6
+00:00:11,611 --> 00:00:13,015
+lawmakers and its courts.
+
+7
+00:00:13,015 --> 00:00:15,419
+Judges in Seoul are publicly pushing back
+
+8
+00:00:15,419 --> 00:00:17,588
+on the ruling party's push to impeach
+
+9
+00:00:17,588 --> 00:00:19,288
+the Chief Justice, Jo Heedae.
+
+10
+00:00:19,288 --> 00:00:21,631
+Two judges' councils, with 49 and 52
+
+11
+00:00:21,631 --> 00:00:23,974
+votes, called it a political attempt
+
+12
+00:00:23,974 --> 00:00:25,991
+to shake judicial independence.
+
+13
+00:00:25,991 --> 00:00:28,376
+The Democratic Party points to the court's
+
+14
+00:00:28,376 --> 00:00:30,875
+response during the 2024 martial-law crisis,
+
+15
+00:00:30,875 --> 00:00:33,317
+and will report the motion to its lawmakers
+
+16
+00:00:33,317 --> 00:00:34,112
+on December 8.
+
+17
+00:00:34,112 --> 00:00:36,138
+Critics say just filing it would suspend
+
+18
+00:00:36,138 --> 00:00:37,760
+him and pressure ongoing trials.
+
+19
+00:00:37,760 --> 00:00:40,481
+Next, President Lee Jaemyung hosted thirteen
+
+20
+00:00:40,481 --> 00:00:42,830
+veteran lawmakers from his party for a
+
+21
+00:00:42,830 --> 00:00:44,562
+four-and-a-half-hour dinner.
+
+22
+00:00:44,562 --> 00:00:46,882
+Former leader Jung Chungrae demanded an
+
+23
+00:00:46,882 --> 00:00:49,321
+apology over a heated remark, and current
+
+24
+00:00:49,321 --> 00:00:50,987
+leader Kim Minseok accepted.
+
+25
+00:00:50,987 --> 00:00:52,978
+Lee asked them to move past black-and-white
+
+26
+00:00:52,978 --> 00:00:54,830
+thinking and act like a governing party.
+
+27
+00:00:54,830 --> 00:00:57,649
+Meanwhile, the opposition People Power Party
+
+28
+00:00:57,649 --> 00:01:00,531
+demanded that two cabinet nominees, Han Junho
+
+29
+00:01:00,531 --> 00:01:02,325
+and Kang Kumsil, step aside.
+
+30
+00:01:02,325 --> 00:01:03,946
+Those claims are still unverified,
+
+31
+00:01:03,946 --> 00:01:05,662
+and the nominees will answer them at
+
+32
+00:01:05,662 --> 00:01:06,997
+their confirmation hearings.
+
+33
+00:01:06,997 --> 00:01:09,800
+Next, one of the world's biggest EV-battery
+
+34
+00:01:09,800 --> 00:01:12,277
+makers, LG Energy Solution, was hit by
+
+35
+00:01:12,277 --> 00:01:14,233
+a suspected ransomware attack.
+
+36
+00:01:14,233 --> 00:01:16,586
+It shut down 15 plants in 6 countries
+
+37
+00:01:16,586 --> 00:01:19,256
+at once and reported the attack to Korea's
+
+38
+00:01:19,256 --> 00:01:20,846
+internet security agency.
+
+39
+00:01:20,846 --> 00:01:23,405
+About 32 hours later, its U.S. plants
+
+40
+00:01:23,405 --> 00:01:26,103
+restarted first, and 13 of the 15 sites
+
+41
+00:01:26,103 --> 00:01:27,763
+were back by December 8.
+
+42
+00:01:27,763 --> 00:01:28,967
+Time for a fact check.
+
+43
+00:01:28,967 --> 00:01:31,223
+Posts online claim the attack leaked all
+
+44
+00:01:31,223 --> 00:01:33,310
+of LG's customer data and technology.
+
+45
+00:01:33,310 --> 00:01:35,406
+What's confirmed is the shutdown, the
+
+46
+00:01:35,406 --> 00:01:37,559
+report to authorities and the restart.
+
+47
+00:01:37,559 --> 00:01:39,145
+Data theft is not confirmed.
+
+48
+00:01:39,145 --> 00:01:40,728
+Our verdict: unproven.
+
+49
+00:01:40,728 --> 00:01:42,703
+Heavy rain broke a spillway wall at
+
+50
+00:01:42,703 --> 00:01:45,017
+a reservoir in Yeongdeok, in southeastern
+
+51
+00:01:45,017 --> 00:01:46,202
+Korea, on December 7.
+
+52
+00:01:46,202 --> 00:01:48,365
+The county sent emergency alerts and moved
+
+53
+00:01:48,365 --> 00:01:50,426
+villagers downstream to a senior center.
+
+54
+00:01:50,426 --> 00:01:52,676
+Prime Minister Han Sungsook ordered a
+
+55
+00:01:52,676 --> 00:01:54,805
+fast evacuation and urgent repairs.
+
+56
+00:01:54,805 --> 00:01:57,330
+A spillway is the channel that safely carries
+
+57
+00:01:57,330 --> 00:01:59,743
+overflow out of a reservoir, so its failure
+
+58
+00:01:59,743 --> 00:02:01,426
+can put the whole dam at risk.
+
+59
+00:02:01,426 --> 00:02:03,988
+Next, Korea is reworking its Basic Pension,
+
+60
+00:02:03,988 --> 00:02:05,775
+a monthly payment for seniors.
+
+61
+00:02:05,775 --> 00:02:08,026
+Right now, people 65 and older in
+
+62
+00:02:08,026 --> 00:02:10,141
+the bottom 70 percent by income
+
+63
+00:02:10,141 --> 00:02:11,915
+all get about 350,000 won.
+
+64
+00:02:11,915 --> 00:02:14,390
+Starting next year, the lowest-income
+
+65
+00:02:14,390 --> 00:02:16,799
+30 percent will get 380,000 won, and
+
+66
+00:02:16,799 --> 00:02:18,873
+couples will see a smaller cut.
+
+67
+00:02:18,873 --> 00:02:21,083
+A key committee passed the bill with
+
+68
+00:02:21,083 --> 00:02:22,680
+support from both parties.
+
+69
+00:02:22,680 --> 00:02:24,237
+Here's one for the AI era.
+
+70
+00:02:24,237 --> 00:02:26,198
+Everyone taking a public-sector job
+
+71
+00:02:26,198 --> 00:02:28,159
+exam in Korea will now go through a
+
+72
+00:02:28,159 --> 00:02:30,231
+metal detector, to stop cheating with
+
+73
+00:02:30,231 --> 00:02:31,744
+gadgets like smart glasses.
+
+74
+00:02:31,744 --> 00:02:33,830
+Phones, smartwatches and smart glasses
+
+75
+00:02:33,830 --> 00:02:35,807
+get collected at the door, and Wi-Fi
+
+76
+00:02:35,807 --> 00:02:37,729
+and Bluetooth signals are monitored
+
+77
+00:02:37,729 --> 00:02:38,608
+during the test.
+
+78
+00:02:38,608 --> 00:02:40,313
+Critics say clear rules are needed
+
+79
+00:02:40,313 --> 00:02:41,917
+for people who use hearing aids.
+
+80
+00:02:41,917 --> 00:02:44,429
+In the Middle East and Africa, smartphone
+
+81
+00:02:44,429 --> 00:02:46,634
+shipments fell 25 percent, according
+
+82
+00:02:46,634 --> 00:02:48,165
+to Counterpoint Research.
+
+83
+00:02:48,165 --> 00:02:50,186
+But Samsung only slipped 5 percent
+
+84
+00:02:50,186 --> 00:02:52,147
+and grew its share to 34 percent.
+
+85
+00:02:52,147 --> 00:02:54,608
+That means one in three phones sold there
+
+86
+00:02:54,608 --> 00:02:56,948
+is now a Samsung, and Samsung and Apple
+
+87
+00:02:56,948 --> 00:02:58,449
+together hold 43 percent.
+
+88
+00:02:58,449 --> 00:03:00,473
+Analysts say supply-chain muscle made the
+
+89
+00:03:00,473 --> 00:03:02,497
+difference during a memory-chip shortage.
+
+90
+00:03:02,497 --> 00:03:05,168
+And 133 countries, including South Korea,
+
+91
+00:03:05,168 --> 00:03:07,449
+have now backed a pledge to respect
+
+92
+00:03:07,449 --> 00:03:09,468
+international humanitarian law.
+
+93
+00:03:09,468 --> 00:03:11,218
+Officials met near the Dead Sea
+
+94
+00:03:11,218 --> 00:03:12,573
+in Jordan on December 7.
+
+95
+00:03:12,573 --> 00:03:14,651
+Red lines were projected on landmarks
+
+96
+00:03:14,651 --> 00:03:16,448
+like the Broken Chair in Geneva:
+
+97
+00:03:16,448 --> 00:03:17,571
+even war has limits.
+
+98
+00:03:17,571 --> 00:03:18,873
+Around the world now.
+
+99
+00:03:18,873 --> 00:03:21,622
+Malaysia has restarted the search for
+
+100
+00:03:21,622 --> 00:03:24,372
+Flight MH370, which vanished 12 years
+
+101
+00:03:24,372 --> 00:03:26,378
+ago with 239 people aboard.
+
+102
+00:03:26,378 --> 00:03:29,494
+The Boeing 777 disappeared on its way from
+
+103
+00:03:29,494 --> 00:03:32,313
+Kuala Lumpur to Beijing in March 2014.
+
+104
+00:03:32,313 --> 00:03:34,197
+A deep-sea ship run by U.S.-based
+
+105
+00:03:34,197 --> 00:03:36,309
+Ocean Infinity will comb the southern
+
+106
+00:03:36,309 --> 00:03:37,736
+Indian Ocean for 60 days.
+
+107
+00:03:37,736 --> 00:03:40,428
+In Europe, the EU's top diplomat Kaja Kallas
+
+108
+00:03:40,428 --> 00:03:42,692
+said Jared Kushner buys into Russia's
+
+109
+00:03:42,692 --> 00:03:44,956
+narrative in the Ukraine peace talks.
+
+110
+00:03:44,956 --> 00:03:47,304
+She said any deal to end the war must include
+
+111
+00:03:47,304 --> 00:03:49,600
+Europe, because sanctions and frozen Russian
+
+112
+00:03:49,600 --> 00:03:50,904
+assets are Europe's call.
+
+113
+00:03:50,904 --> 00:03:53,293
+For Potter fans: HBO Max's Harry Potter
+
+114
+00:03:53,293 --> 00:03:55,376
+series premieres on Christmas Day.
+
+115
+00:03:55,376 --> 00:03:57,677
+Season one has eight episodes, about eight
+
+116
+00:03:57,677 --> 00:04:00,252
+hours, covering Harry's first year at Hogwarts.
+
+117
+00:04:00,252 --> 00:04:02,125
+The co-director says having all seven
+
+118
+00:04:02,125 --> 00:04:03,896
+books finished makes a long-running
+
+119
+00:04:03,896 --> 00:04:05,009
+series easier to plan.
+
+120
+00:04:05,009 --> 00:04:07,414
+And finally, freak winter weather in Asia.
+
+121
+00:04:07,414 --> 00:04:09,941
+Japan's Naha Marathon in Okinawa was stopped
+
+122
+00:04:09,941 --> 00:04:12,238
+by heat, a first in its 40-year history.
+
+123
+00:04:12,238 --> 00:04:14,211
+More than 10 inches of rain in Kyushu
+
+124
+00:04:14,211 --> 00:04:16,556
+canceled the Fukuoka International Marathon.
+
+125
+00:04:16,556 --> 00:04:18,862
+Shanghai set its warmest December
+
+126
+00:04:18,862 --> 00:04:19,910
+day since 1921.
+
+127
+00:04:19,910 --> 00:04:21,121
+That's all for today.
+
+128
+00:04:21,121 --> 00:04:23,213
+If this helped, please subscribe, hit
+
+129
+00:04:23,213 --> 00:04:24,965
+like and turn on notifications.
+
+130
+00:04:24,965 --> 00:04:27,410
+This was KIND News. Thanks for watching.
