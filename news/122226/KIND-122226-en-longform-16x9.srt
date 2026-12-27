@@ -1,0 +1,447 @@
+1
+00:00:00,000 --> 00:00:05,399
+KIND Dec. 22: Half of Korea’s Exports Are Now Chips
+
+2
+00:00:05,399 --> 00:00:18,553
+Today is Tuesday, December 22, 2026, the longest night of the year. Here are six Korean stories that matter to readers in the United States, one at a time.
+
+3
+00:00:18,553 --> 00:00:24,797
+Two numbers came out of Korea on Monday, and they point in opposite directions.
+
+4
+00:00:24,797 --> 00:00:30,471
+Exports reached a record, and the president's approval rating reached a low.
+
+5
+00:00:30,471 --> 00:00:35,061
+Between them is a story about chips, robots and politics.
+
+6
+00:00:35,061 --> 00:00:40,777
+There is also news from Congress that Korean companies are reading closely.
+
+7
+00:00:40,777 --> 00:00:42,554
+Let's begin.
+
+8
+00:00:42,554 --> 00:00:45,883
+First, Korea's exports set a new record.
+
+9
+00:00:45,883 --> 00:00:52,440
+In the first twenty days of December, they reached 78.9 billion dollars.
+
+10
+00:00:52,440 --> 00:00:56,705
+That is up 83.5 percent from a year ago.
+
+11
+00:00:56,705 --> 00:01:02,743
+Chips made up about half of the total, at 39.3 billion dollars.
+
+12
+00:01:02,743 --> 00:01:06,231
+A year ago, their share was closer to a quarter.
+
+13
+00:01:06,231 --> 00:01:09,643
+That is a very fast change for any economy.
+
+14
+00:01:09,643 --> 00:01:14,836
+The main reason is the global race to build artificial intelligence.
+
+15
+00:01:14,836 --> 00:01:20,437
+American companies are among the biggest buyers of Korean memory chips.
+
+16
+00:01:20,437 --> 00:01:26,277
+Every new data center in Texas or Virginia needs thousands of these chips.
+
+17
+00:01:26,277 --> 00:01:31,867
+Shortages have also raised the price of memory for phones and laptops.
+
+18
+00:01:31,867 --> 00:01:38,488
+So far this year, Korea has exported more than 1.1 trillion dollars in goods.
+
+19
+00:01:38,488 --> 00:01:44,573
+That is more than one hundred times what it sold in all of 1977.
+
+20
+00:01:44,573 --> 00:01:48,990
+Supporters say chips give the whole economy a strong engine.
+
+21
+00:01:48,990 --> 00:01:53,466
+Critics warn that one product carries too much of the weight.
+
+22
+00:01:53,466 --> 00:01:58,325
+If chip prices fall, tax revenue and jobs could fall with them.
+
+23
+00:01:58,325 --> 00:02:03,504
+Second, Congress passed a bill to keep advanced chips out of China.
+
+24
+00:02:03,504 --> 00:02:10,173
+The House vote was 331 to 0, and the Senate had already agreed.
+
+25
+00:02:10,173 --> 00:02:15,004
+The bill would require a way to track where advanced chips end up.
+
+26
+00:02:15,004 --> 00:02:20,349
+It would also press allies to follow American rules on chip equipment.
+
+27
+00:02:20,349 --> 00:02:25,815
+That could affect Korean companies, including Samsung and SK Hynix.
+
+28
+00:02:25,815 --> 00:02:28,967
+Both of them run large factories in China.
+
+29
+00:02:28,967 --> 00:02:34,176
+If those factories cannot get new tools, they may slowly fall behind.
+
+30
+00:02:34,176 --> 00:02:37,557
+The bill now needs President Trump's signature.
+
+31
+00:02:37,557 --> 00:02:42,123
+After that, the Commerce Department will write the detailed rules.
+
+32
+00:02:42,123 --> 00:02:48,756
+The timing is sensitive, because a trade truce with China is due to end on January 10.
+
+33
+00:02:48,756 --> 00:02:54,836
+Lawmakers first put these rules in the yearly defense bill, but that bill was delayed.
+
+34
+00:02:54,836 --> 00:03:00,148
+So they moved the chip rules on their own, with support from both parties.
+
+35
+00:03:00,148 --> 00:03:04,317
+Backers say the rules will protect American security.
+
+36
+00:03:04,317 --> 00:03:11,909
+China has promised a firm response, and Europe objects to rules that reach beyond American borders.
+
+37
+00:03:11,909 --> 00:03:17,520
+Third, shares of Hyundai Motor jumped more than fifteen percent on Monday.
+
+38
+00:03:17,520 --> 00:03:21,754
+Investors are excited about a robot called Atlas.
+
+39
+00:03:21,754 --> 00:03:27,683
+It is made by Boston Dynamics, an American company that Hyundai controls.
+
+40
+00:03:27,683 --> 00:03:33,589
+Next month in Las Vegas, the group will show how Atlas could work in warehouses.
+
+41
+00:03:33,589 --> 00:03:39,296
+In a recent test, the robot noticed a part it had dropped and set it aside.
+
+42
+00:03:39,296 --> 00:03:44,741
+Hyundai also plans to use Atlas robots at its new plant in Georgia.
+
+43
+00:03:44,741 --> 00:03:50,744
+Another group company will supply parts, such as the joints and the grippers.
+
+44
+00:03:50,744 --> 00:03:57,729
+The Korean stock index rose 2.7 percent, to 5,290.
+
+45
+00:03:57,729 --> 00:04:01,244
+The won also gained a little against the dollar.
+
+46
+00:04:01,244 --> 00:04:06,561
+Fans of the plan say robots can take over dangerous and heavy work.
+
+47
+00:04:06,561 --> 00:04:12,815
+Labor groups worry about jobs, and the stock is still far below its high in June.
+
+48
+00:04:12,815 --> 00:04:18,147
+Fourth, Korea answered President Trump's remark about American troops.
+
+49
+00:04:18,147 --> 00:04:23,781
+He said on Friday that they may have to leave if there is no deal on trade.
+
+50
+00:04:23,781 --> 00:04:29,747
+The defense ministry said the two militaries have never discussed a withdrawal.
+
+51
+00:04:29,747 --> 00:04:34,595
+It said the topic did not come up when defense chiefs met last week.
+
+52
+00:04:34,595 --> 00:04:39,978
+A spokeswoman said American forces help keep peace across the region.
+
+53
+00:04:39,978 --> 00:04:44,816
+She would not comment on the delay of the defense bill in Congress.
+
+54
+00:04:44,816 --> 00:04:50,023
+Talks on who commands the forces in a war will continue into next year.
+
+55
+00:04:50,023 --> 00:04:55,712
+For American families living near the bases, daily life goes on as usual.
+
+56
+00:04:55,712 --> 00:05:00,453
+Some say the denial shows that daily cooperation is steady.
+
+57
+00:05:00,453 --> 00:05:05,952
+Others say words from a president should still be taken seriously.
+
+58
+00:05:05,952 --> 00:05:11,647
+Fifth, President Lee's approval rating fell to 29.3 percent.
+
+59
+00:05:11,647 --> 00:05:16,465
+It is the first time this weekly poll has shown him below thirty.
+
+60
+00:05:16,465 --> 00:05:20,823
+Almost sixty-nine percent said he is doing a poor job.
+
+61
+00:05:20,823 --> 00:05:24,373
+The rating has now fallen for four weeks in a row.
+
+62
+00:05:24,373 --> 00:05:30,528
+Support dropped most among older voters and in the southwest, his party's home base.
+
+63
+00:05:30,528 --> 00:05:38,720
+His party has 31.3 percent support, and the main opposition has 44.7 percent.
+
+64
+00:05:38,720 --> 00:05:44,949
+Lee returned from Miami and Lima on Monday morning, with this news waiting for him.
+
+65
+00:05:44,949 --> 00:05:49,573
+The president's office said it would work with a sense of urgency.
+
+66
+00:05:49,573 --> 00:05:54,091
+His allies say better prices and jobs can win people back.
+
+67
+00:05:54,091 --> 00:06:00,353
+His rivals blame the impeachment of the chief justice and a disputed cabinet choice.
+
+68
+00:06:00,353 --> 00:06:05,836
+Sixth, Korean judges spoke out about the impeachment of the chief justice.
+
+69
+00:06:05,836 --> 00:06:11,510
+Elected representatives of the judges expressed deep concern and regret.
+
+70
+00:06:11,510 --> 00:06:16,755
+Ninety of the 130 members took part in Monday's meeting.
+
+71
+00:06:16,755 --> 00:06:22,025
+It was their second statement in a month, and stronger than the first.
+
+72
+00:06:22,025 --> 00:06:25,713
+Judges in Korea rarely speak together in public.
+
+73
+00:06:25,713 --> 00:06:30,416
+They also said the courts must work harder to earn public trust.
+
+74
+00:06:30,416 --> 00:06:37,025
+The Constitutional Court will hold its first preparatory hearing on December 29.
+
+75
+00:06:37,025 --> 00:06:42,453
+Until the court decides, the chief justice is suspended from his duties.
+
+76
+00:06:42,453 --> 00:06:47,258
+Supporters say judges have a duty to defend independent courts.
+
+77
+00:06:47,258 --> 00:06:52,253
+Others feel that judges should stay out of political disputes.
+
+78
+00:06:52,253 --> 00:06:55,284
+Why are Korea's exports growing so fast?
+
+79
+00:06:55,284 --> 00:07:02,798
+Memory chips for artificial intelligence are in short supply, so both sales and prices are up.
+
+80
+00:07:02,798 --> 00:07:05,602
+Does Korea depend too much on chips?
+
+81
+00:07:05,602 --> 00:07:08,765
+Chips are now about half of all exports.
+
+82
+00:07:08,765 --> 00:07:12,748
+That is a strength today and a risk if prices fall.
+
+83
+00:07:12,748 --> 00:07:15,059
+Is the chip bill already law?
+
+84
+00:07:15,059 --> 00:07:16,792
+Not yet.
+
+85
+00:07:16,792 --> 00:07:21,486
+It has passed both chambers and needs the president's signature.
+
+86
+00:07:21,486 --> 00:07:24,670
+Will the bill hurt Samsung and SK Hynix?
+
+87
+00:07:24,670 --> 00:07:27,733
+It could affect their factories in China.
+
+88
+00:07:27,733 --> 00:07:31,056
+The details will come later in federal rules.
+
+89
+00:07:31,056 --> 00:07:33,481
+Who makes the Atlas robot?
+
+90
+00:07:33,481 --> 00:07:39,679
+Boston Dynamics, based in Massachusetts and controlled by Hyundai Motor Group.
+
+91
+00:07:39,679 --> 00:07:42,950
+When will Hyundai show its new robot plans?
+
+92
+00:07:42,950 --> 00:07:47,514
+At CES in Las Vegas, which opens on January 6.
+
+93
+00:07:47,514 --> 00:07:51,248
+Is the United States pulling troops out of Korea?
+
+94
+00:07:51,248 --> 00:07:53,581
+There is no such decision.
+
+95
+00:07:53,581 --> 00:07:58,536
+Korea says its military has never discussed it with Washington.
+
+96
+00:07:58,536 --> 00:08:00,933
+How reliable is the poll?
+
+97
+00:08:00,933 --> 00:08:07,331
+It asked 2,517 adults by automated phone calls.
+
+98
+00:08:07,331 --> 00:08:10,314
+The margin of error is about two points.
+
+99
+00:08:10,314 --> 00:08:12,915
+Can the judges stop the impeachment?
+
+100
+00:08:12,915 --> 00:08:14,394
+No.
+
+101
+00:08:14,394 --> 00:08:17,117
+Their statement has no legal force.
+
+102
+00:08:17,117 --> 00:08:19,998
+The Constitutional Court will decide.
+
+103
+00:08:19,998 --> 00:08:21,834
+What is dongji?
+
+104
+00:08:21,834 --> 00:08:24,177
+It is the winter solstice.
+
+105
+00:08:24,177 --> 00:08:29,509
+Koreans eat red bean porridge, an old custom to chase away bad luck.
+
+106
+00:08:29,509 --> 00:08:36,028
+To sum up, chips are lifting Korea's economy, while politics is pulling at its mood.
+
+107
+00:08:36,028 --> 00:08:41,148
+American decisions on chips and troops will shape what comes next.
+
+108
+00:08:41,148 --> 00:08:46,837
+Tomorrow, the government will name the public agencies that must leave Seoul.
+
+109
+00:08:46,837 --> 00:08:51,141
+Students also plan to march to the National Assembly.
+
+110
+00:08:51,141 --> 00:08:55,528
+We will look at both, calmly, with views from each side.
+
+111
+00:08:55,528 --> 00:09:00,500
+And if you know a Korean neighbor, wish them a happy dongji tonight.
+
+112
+00:09:00,500 --> 00:09:05,608
+If this briefing helped you, please subscribe and leave a like.

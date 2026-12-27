@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:04,983
+Six Korean Stories in 5 Minutes, Dec. 22
+
+2
+00:00:04,983 --> 00:00:11,827
+Here are six stories from Korea for readers in the United States, in about five minutes.
+
+3
+00:00:11,827 --> 00:00:15,156
+First, Korea's exports set a new record.
+
+4
+00:00:15,156 --> 00:00:21,713
+In the first twenty days of December, they reached 78.9 billion dollars.
+
+5
+00:00:21,713 --> 00:00:25,978
+That is up 83.5 percent from a year ago.
+
+6
+00:00:25,978 --> 00:00:32,016
+Chips made up about half of the total, at 39.3 billion dollars.
+
+7
+00:00:32,016 --> 00:00:35,504
+A year ago, their share was closer to a quarter.
+
+8
+00:00:35,504 --> 00:00:38,916
+That is a very fast change for any economy.
+
+9
+00:00:38,916 --> 00:00:44,109
+The main reason is the global race to build artificial intelligence.
+
+10
+00:00:44,109 --> 00:00:49,710
+American companies are among the biggest buyers of Korean memory chips.
+
+11
+00:00:49,710 --> 00:00:55,550
+Every new data center in Texas or Virginia needs thousands of these chips.
+
+12
+00:00:55,550 --> 00:00:59,967
+Supporters say chips give the whole economy a strong engine.
+
+13
+00:00:59,967 --> 00:01:04,443
+Critics warn that one product carries too much of the weight.
+
+14
+00:01:04,443 --> 00:01:09,623
+Second, Congress passed a bill to keep advanced chips out of China.
+
+15
+00:01:09,623 --> 00:01:16,291
+The House vote was 331 to 0, and the Senate had already agreed.
+
+16
+00:01:16,291 --> 00:01:21,122
+The bill would require a way to track where advanced chips end up.
+
+17
+00:01:21,122 --> 00:01:26,467
+It would also press allies to follow American rules on chip equipment.
+
+18
+00:01:26,467 --> 00:01:31,933
+That could affect Korean companies, including Samsung and SK Hynix.
+
+19
+00:01:31,933 --> 00:01:35,085
+Both of them run large factories in China.
+
+20
+00:01:35,085 --> 00:01:40,294
+If those factories cannot get new tools, they may slowly fall behind.
+
+21
+00:01:40,294 --> 00:01:43,675
+The bill now needs President Trump's signature.
+
+22
+00:01:43,675 --> 00:01:49,756
+Lawmakers first put these rules in the yearly defense bill, but that bill was delayed.
+
+23
+00:01:49,756 --> 00:01:53,925
+Backers say the rules will protect American security.
+
+24
+00:01:53,925 --> 00:02:01,516
+China has promised a firm response, and Europe objects to rules that reach beyond American borders.
+
+25
+00:02:01,516 --> 00:02:07,127
+Third, shares of Hyundai Motor jumped more than fifteen percent on Monday.
+
+26
+00:02:07,127 --> 00:02:11,362
+Investors are excited about a robot called Atlas.
+
+27
+00:02:11,362 --> 00:02:17,290
+It is made by Boston Dynamics, an American company that Hyundai controls.
+
+28
+00:02:17,290 --> 00:02:23,196
+Next month in Las Vegas, the group will show how Atlas could work in warehouses.
+
+29
+00:02:23,196 --> 00:02:28,904
+In a recent test, the robot noticed a part it had dropped and set it aside.
+
+30
+00:02:28,904 --> 00:02:34,348
+Hyundai also plans to use Atlas robots at its new plant in Georgia.
+
+31
+00:02:34,348 --> 00:02:40,351
+Another group company will supply parts, such as the joints and the grippers.
+
+32
+00:02:40,351 --> 00:02:47,336
+The Korean stock index rose 2.7 percent, to 5,290.
+
+33
+00:02:47,336 --> 00:02:52,668
+Fourth, Korea answered President Trump's remark about American troops.
+
+34
+00:02:52,668 --> 00:02:58,302
+He said on Friday that they may have to leave if there is no deal on trade.
+
+35
+00:02:58,302 --> 00:03:04,268
+The defense ministry said the two militaries have never discussed a withdrawal.
+
+36
+00:03:04,268 --> 00:03:09,116
+It said the topic did not come up when defense chiefs met last week.
+
+37
+00:03:09,116 --> 00:03:14,499
+A spokeswoman said American forces help keep peace across the region.
+
+38
+00:03:14,499 --> 00:03:19,337
+She would not comment on the delay of the defense bill in Congress.
+
+39
+00:03:19,337 --> 00:03:24,544
+Talks on who commands the forces in a war will continue into next year.
+
+40
+00:03:24,544 --> 00:03:30,239
+Fifth, President Lee's approval rating fell to 29.3 percent.
+
+41
+00:03:30,239 --> 00:03:35,057
+It is the first time this weekly poll has shown him below thirty.
+
+42
+00:03:35,057 --> 00:03:39,415
+Almost sixty-nine percent said he is doing a poor job.
+
+43
+00:03:39,415 --> 00:03:42,965
+The rating has now fallen for four weeks in a row.
+
+44
+00:03:42,965 --> 00:03:49,120
+Support dropped most among older voters and in the southwest, his party's home base.
+
+45
+00:03:49,120 --> 00:03:57,312
+His party has 31.3 percent support, and the main opposition has 44.7 percent.
+
+46
+00:03:57,312 --> 00:04:02,796
+Sixth, Korean judges spoke out about the impeachment of the chief justice.
+
+47
+00:04:02,796 --> 00:04:08,469
+Elected representatives of the judges expressed deep concern and regret.
+
+48
+00:04:08,469 --> 00:04:13,715
+Ninety of the 130 members took part in Monday's meeting.
+
+49
+00:04:13,715 --> 00:04:18,984
+It was their second statement in a month, and stronger than the first.
+
+50
+00:04:18,984 --> 00:04:22,672
+Judges in Korea rarely speak together in public.
+
+51
+00:04:22,672 --> 00:04:27,376
+They also said the courts must work harder to earn public trust.
+
+52
+00:04:27,376 --> 00:04:32,232
+Is it wise for one product to carry half of a country's exports?
+
+53
+00:04:32,232 --> 00:04:37,056
+Tell us in the comments, and please subscribe and like.
