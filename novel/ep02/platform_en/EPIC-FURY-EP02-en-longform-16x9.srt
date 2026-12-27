@@ -1,0 +1,455 @@
+1
+00:00:00,000 --> 00:00:06,180
+Epic Fury, Episode 2: The Arithmetic of Decapitation
+
+2
+00:00:06,180 --> 00:00:17,492
+Today, we sum up Epic Fury Episode 2, The Arithmetic of Decapitation: the real situation on days two to four of the war, and the novel's scenes.
+
+3
+00:00:17,492 --> 00:00:28,420
+This video is a war novel inspired by the US and Israeli military campaign against Iran that began on February 28, 2026.
+
+4
+00:00:28,420 --> 00:00:34,140
+The first part covers the real situation, as confirmed by public reporting.
+
+5
+00:00:34,140 --> 00:00:38,108
+The second part is fiction, written by the author.
+
+6
+00:00:38,108 --> 00:00:49,348
+The characters, their conversations and the classified documents in the story are invented, and nothing attributed to real people reflects what they actually said or did.
+
+7
+00:00:49,348 --> 00:00:52,476
+First, the real situation.
+
+8
+00:00:52,476 --> 00:00:59,876
+This episode covers March 1 to March 3, 2026, days two to four of the war.
+
+9
+00:00:59,876 --> 00:01:09,988
+On March 1, the Iranian government officially confirmed the death of Supreme Leader Ali Khamenei and declared forty days of national mourning.
+
+10
+00:01:09,988 --> 00:01:22,428
+That same day, Ali Larijani, secretary of the Supreme National Security Council, announced an interim leadership council to run the country until a successor was chosen.
+
+11
+00:01:22,428 --> 00:01:25,100
+The bombing did not stop.
+
+12
+00:01:25,100 --> 00:01:33,508
+In Tehran, the Revolutionary Court building was destroyed and the Revolutionary Guards' Thar-Allah headquarters collapsed.
+
+13
+00:01:33,508 --> 00:01:41,556
+An Iranian missile struck a synagogue in Beit Shemesh, Israel, killing nine people and wounding sixty-five.
+
+14
+00:01:41,556 --> 00:01:47,396
+Near the Strait of Hormuz, the tankers Skylight and MKD Vyom were hit.
+
+15
+00:01:47,396 --> 00:01:56,140
+As insurers pulled out, tanker traffic all but stopped, and about one hundred fifty ships were stranded in and around the strait.
+
+16
+00:01:56,140 --> 00:02:01,956
+At Kuwait's Shuaiba port, a drone attack killed six US service members.
+
+17
+00:02:01,956 --> 00:02:06,092
+They were the first American combat deaths of the war.
+
+18
+00:02:06,092 --> 00:02:09,388
+On March 2, the war widened.
+
+19
+00:02:09,388 --> 00:02:19,044
+After Hezbollah fired rockets at Haifa, the Israeli military called it an official declaration of war and began striking Beirut.
+
+20
+00:02:19,044 --> 00:02:29,252
+An entrance building at the Natanz nuclear site was hit, but the International Atomic Energy Agency said the enrichment facility itself was not affected.
+
+21
+00:02:29,252 --> 00:02:36,532
+QatarEnergy halted liquefied natural gas production after attacks on its gas facilities.
+
+22
+00:02:36,532 --> 00:02:42,420
+Over Kuwait, three US Air Force F-15s were brought down by friendly fire.
+
+23
+00:02:42,420 --> 00:02:53,900
+On Monday morning, March 2, Brent crude rose more than seven percent to around seventy-eight dollars a barrel, and briefly topped eighty dollars right after trading opened.
+
+24
+00:02:53,900 --> 00:03:06,052
+On March 3, the buildings of the Assembly of Experts and the Supreme National Security Council were bombed, and the Golestan Palace, a UNESCO World Heritage site, was damaged.
+
+25
+00:03:06,052 --> 00:03:13,452
+US Central Command said it had destroyed seventeen Iranian naval vessels, including a submarine.
+
+26
+00:03:13,452 --> 00:03:19,172
+Iran's Red Crescent put the Iranian death toll at seven hundred eighty-seven.
+
+27
+00:03:19,172 --> 00:03:28,036
+By March 3, Bahrain had intercepted one hundred sixty-six projectiles: seventy-four missiles and ninety-two drones.
+
+28
+00:03:28,036 --> 00:03:33,252
+That same day, Israel approved a ground operation in Lebanon.
+
+29
+00:03:33,252 --> 00:03:42,428
+Between thirteen and fifteen million barrels of oil pass through the Strait of Hormuz every day, about twenty percent of world supply.
+
+30
+00:03:42,428 --> 00:03:52,660
+Qatar supplies about a fifth of the world's liquefied natural gas, so power plants in Korea, Japan and Taiwan are tied to those ships as well.
+
+31
+00:03:52,660 --> 00:03:57,204
+That is the real situation as confirmed by public reporting.
+
+32
+00:03:57,204 --> 00:04:00,188
+Now we move into the war novel.
+
+33
+00:04:00,188 --> 00:04:05,044
+This episode is called The Arithmetic of Decapitation.
+
+34
+00:04:05,044 --> 00:04:09,588
+It is the story of a head that was cut off, while the body lived on.
+
+35
+00:04:09,588 --> 00:04:17,780
+The first scene opens before dawn on March 1, at the CIA's Iran Operations Center in Langley, Virginia.
+
+36
+00:04:17,780 --> 00:04:26,812
+Analyst Leila Shirazi sees something on the electromagnetic signal screen for the Fordow nuclear site that should not be there.
+
+37
+00:04:26,812 --> 00:04:35,868
+A low-frequency signal pulsing every five point seven seconds, like a heartbeat, the kind that comes from spinning centrifuges.
+
+38
+00:04:35,868 --> 00:04:45,452
+Fordow had been judged inoperable after US Air Force B-2 bombers dropped twelve bunker busters on it in June 2025.
+
+39
+00:04:45,452 --> 00:04:55,948
+Leila checks the signal with Sam Farrell, a senior satellite analyst, and concludes that it matches the operating cycle of IR-6 centrifuges.
+
+40
+00:04:55,948 --> 00:04:58,620
+She saves a short report.
+
+41
+00:04:58,620 --> 00:05:04,364
+Its title is three words: Fordow, verification requested.
+
+42
+00:05:04,364 --> 00:05:09,820
+This operating signal and the CIA assessment are the author's invention.
+
+43
+00:05:09,820 --> 00:05:16,812
+The second scene takes place at an air defense command post in the Alborz Mountains, north of Tehran.
+
+44
+00:05:16,812 --> 00:05:22,724
+Colonel Darius Sepahvand hears of the Supreme Leader's death on state television.
+
+45
+00:05:22,724 --> 00:05:31,612
+His radar shows nothing but noise, and the commanders who could order an intercept died together in a single meeting room.
+
+46
+00:05:31,612 --> 00:05:40,932
+To the south, the Revolutionary Guards keep firing missiles, but he knows the arithmetic: every launch leaves fewer missiles.
+
+47
+00:05:40,932 --> 00:05:48,284
+He has not been able to reach his daughter Narges, twenty-four, in western Tehran since the previous afternoon.
+
+48
+00:05:48,284 --> 00:05:54,028
+The head had been cut off, yet the body still stood, waiting for orders.
+
+49
+00:05:54,028 --> 00:06:00,396
+The third scene is at Mina Salman port in Bahrain, headquarters of the US Fifth Fleet.
+
+50
+00:06:00,396 --> 00:06:09,740
+Lieutenant Kim Junho, a South Korean navy liaison officer, runs to the underground command post as missile sirens wail.
+
+51
+00:06:09,740 --> 00:06:17,692
+For the ninety seconds that the Patriot batteries fire, he grips the leg of a desk and stares at his shaking hands.
+
+52
+00:06:17,692 --> 00:06:25,644
+Almost everything is intercepted, but one drone slips through and slams into a hotel in downtown Manama.
+
+53
+00:06:25,644 --> 00:06:28,797
+He still has not called his parents in Seoul.
+
+54
+00:06:28,797 --> 00:06:32,333
+He is afraid they will hear his voice tremble.
+
+55
+00:06:32,333 --> 00:06:37,381
+The fourth scene is Vali-e Asr Avenue in Tehran.
+
+56
+00:06:37,381 --> 00:06:44,325
+On the afternoon the Supreme Leader's death is confirmed, people gather in the street chanting for freedom.
+
+57
+00:06:44,325 --> 00:06:52,205
+Soraya Tahir, a third-year student at Sharif University of Technology, stands among them without a headscarf.
+
+58
+00:06:52,205 --> 00:06:59,749
+As the Basij push in and gunfire echoes, one young militiaman lowers his baton and stops.
+
+59
+00:06:59,749 --> 00:07:04,365
+Soraya thinks: bombs do not stop, but people can.
+
+60
+00:07:04,365 --> 00:07:12,053
+The militiaman who stops is fiction, but reports that security forces fired on celebrating citizens were real.
+
+61
+00:07:12,053 --> 00:07:19,285
+The fifth scene is on the bridge of the aircraft carrier USS Gerald Ford, in the eastern Mediterranean.
+
+62
+00:07:19,285 --> 00:07:27,477
+Captain Marcus Webb reads about Hezbollah entering the war, six American dead, and the standstill at Hormuz.
+
+63
+00:07:27,477 --> 00:07:36,245
+Journalist Sarah Callahan tells him she wrote the story of Nariman, a child pulled from a house destroyed in an airstrike.
+
+64
+00:07:36,245 --> 00:07:41,005
+When she says it was our bombs that did it, Captain Webb does not answer.
+
+65
+00:07:41,005 --> 00:07:46,029
+The sixth scene is a philosophy office at the University of Tehran.
+
+66
+00:07:46,029 --> 00:07:56,165
+Professor Azad Moradi, seventy-two, fills the last blank page of a notebook he bought in 1973, fifty-three years later.
+
+67
+00:07:56,165 --> 00:08:03,061
+Outside his window, students are singing, without headscarves, men and women together.
+
+68
+00:08:03,061 --> 00:08:10,293
+He thinks that bombs destroy and are done, while singing is the will to build something.
+
+69
+00:08:10,293 --> 00:08:14,381
+The final scene returns to Langley on March 3.
+
+70
+00:08:14,381 --> 00:08:23,821
+A meeting is called on the Fordow signal, and Leila reports a better than eighty-five percent chance that some centrifuge halls are still running.
+
+71
+00:08:23,821 --> 00:08:29,445
+Asked whether she recommends another strike, she says that is not an analyst's decision.
+
+72
+00:08:29,445 --> 00:08:35,261
+But she knows her report could put a mountain no one was aiming at onto the target list.
+
+73
+00:08:35,261 --> 00:08:45,661
+At the same hour in Seoul, researcher Kang Yujin pauses while coding an algorithm that predicts hostile behavior by AI systems, and watches the breaking news.
+
+74
+00:08:45,661 --> 00:08:52,245
+And in the street, Soraya looks up at a patch of blue sky between the columns of black smoke.
+
+75
+00:08:52,245 --> 00:08:55,157
+Now for some common questions.
+
+76
+00:08:55,157 --> 00:08:59,701
+Is Epic Fury Episode 2 based on real events?
+
+77
+00:08:59,701 --> 00:09:06,933
+The setting, dates, major strikes and casualty figures are facts confirmed by public reporting.
+
+78
+00:09:06,933 --> 00:09:13,277
+The characters, conversations and classified documents are the author's invention.
+
+79
+00:09:13,277 --> 00:09:16,117
+When was Khamenei's death confirmed?
+
+80
+00:09:16,117 --> 00:09:25,629
+He was killed on February 28 when the Israeli air force struck his residential compound, and the Iranian government confirmed it on March 1.
+
+81
+00:09:25,629 --> 00:09:28,565
+What is the interim leadership council?
+
+82
+00:09:28,565 --> 00:09:33,517
+It holds the Supreme Leader's powers until a successor is chosen.
+
+83
+00:09:33,517 --> 00:09:38,349
+Ali Larijani announced its formation on March 1.
+
+84
+00:09:38,349 --> 00:09:41,453
+Who chooses Iran's Supreme Leader?
+
+85
+00:09:41,453 --> 00:09:46,477
+The Assembly of Experts, a body of eighty-eight clerics.
+
+86
+00:09:46,477 --> 00:09:49,677
+Its building was bombed on March 3.
+
+87
+00:09:49,677 --> 00:09:53,213
+Why did the Strait of Hormuz come to a halt?
+
+88
+00:09:53,213 --> 00:09:59,029
+Not because of mines, but because tankers were hit and insurers refused cover.
+
+89
+00:09:59,029 --> 00:10:03,885
+Iranian mine-laying was not confirmed until March 10.
+
+90
+00:10:03,885 --> 00:10:07,109
+Why does the Strait of Hormuz matter?
+
+91
+00:10:07,109 --> 00:10:14,797
+Thirteen to fifteen million barrels of oil a day, about twenty percent of world supply, pass through it.
+
+92
+00:10:14,797 --> 00:10:17,469
+How does this affect Korea?
+
+93
+00:10:17,469 --> 00:10:28,973
+With Qatar's gas production halted, energy supplies in Korea, Japan and Taiwan, which rely on Qatar for much of their liquefied natural gas, came under strain.
+
+94
+00:10:28,973 --> 00:10:32,869
+When did the first American combat deaths occur?
+
+95
+00:10:32,869 --> 00:10:40,053
+On March 1, when a drone attack on Kuwait's Shuaiba port killed six US service members.
+
+96
+00:10:40,053 --> 00:10:43,085
+Why does Hezbollah's entry matter?
+
+97
+00:10:43,085 --> 00:10:52,213
+Its attack on Haifa on March 2 extended the war to Lebanon, and Israel approved a ground operation there on March 3.
+
+98
+00:10:52,213 --> 00:10:55,725
+Did the Fordow nuclear site really restart?
+
+99
+00:10:55,725 --> 00:10:58,397
+There is no public record of that.
+
+100
+00:10:58,397 --> 00:11:09,781
+After the June 2025 strikes, the IAEA confirmed that nearly all of the sensitive equipment had been destroyed, and the operating signal in the novel is fiction.
+
+101
+00:11:09,781 --> 00:11:12,453
+What is the Basij?
+
+102
+00:11:12,453 --> 00:11:23,309
+A paramilitary militia under the Revolutionary Guards, created after the 1979 revolution and used to suppress protests and police the population.
+
+103
+00:11:23,309 --> 00:11:25,981
+What is the Golestan Palace?
+
+104
+00:11:25,981 --> 00:11:34,581
+A palace of the Qajar dynasty and a UNESCO World Heritage site, damaged by nearby bombing on March 3.
+
+105
+00:11:34,581 --> 00:11:38,765
+Is Lieutenant Kim Junho a real person?
+
+106
+00:11:38,765 --> 00:11:40,333
+No.
+
+107
+00:11:40,333 --> 00:11:49,173
+Kim Junho, Leila Shirazi, Darius Sepahvand, Soraya Tahir and Azad Moradi are all fictional characters.
+
+108
+00:11:49,173 --> 00:11:51,845
+What happens in the next episode?
+
+109
+00:11:51,845 --> 00:12:00,013
+In Episode 3, The Weight of Negotiation, the war spreads beyond the Gulf on March 4.
+
+110
+00:12:00,013 --> 00:12:05,901
+Israeli ground forces cross into Lebanon, and Qatar declares force majeure.
+
+111
+00:12:05,901 --> 00:12:08,573
+To sum up today's episode:
+
+112
+00:12:08,573 --> 00:12:13,069
+Khamenei's death was confirmed, but the war did not end.
+
+113
+00:12:13,069 --> 00:12:16,965
+It spread across the Gulf and into Lebanon.
+
+114
+00:12:16,965 --> 00:12:26,309
+The novel follows a country that has lost its leadership, the people inside it who stop, and the way intelligence moves a war.
