@@ -1,0 +1,407 @@
+1
+00:00:00,000 --> 00:00:05,314
+KIND Dec. 17: Trump and Lee to Meet at Mar-a-Lago
+
+2
+00:00:05,314 --> 00:00:16,807
+Today is Thursday, December 17, 2026. Here are six Korean stories that matter to readers in the United States, one at a time.
+
+3
+00:00:16,807 --> 00:00:19,549
+Wednesday was a busy day in Seoul.
+
+4
+00:00:19,549 --> 00:00:24,607
+A summit was set, missiles flew, and a car partnership stalled.
+
+5
+00:00:24,607 --> 00:00:26,997
+Let's take the stories in order.
+
+6
+00:00:26,997 --> 00:00:28,869
+First, the summit.
+
+7
+00:00:28,869 --> 00:00:37,003
+South Korean President Lee Jae Myung will meet President Trump on Friday at Mar-a-Lago in Florida.
+
+8
+00:00:37,003 --> 00:00:45,305
+The meeting is set for 4 PM local time, according to Seoul's national security adviser, Wi Sung-lac.
+
+9
+00:00:45,305 --> 00:00:47,665
+It will be their fourth summit.
+
+10
+00:00:47,665 --> 00:00:54,985
+Korean media say Lee is the first Asian leader to hold talks at Mar-a-Lago in Trump's second term.
+
+11
+00:00:54,985 --> 00:01:05,417
+The agenda includes wartime command of Korean forces, nuclear-powered submarines, shipbuilding and Korean investment in the United States.
+
+12
+00:01:05,417 --> 00:01:10,318
+Lee flies to Peru first, then returns to Florida for the talks.
+
+13
+00:01:10,318 --> 00:01:17,779
+Seoul sees a chance to restart talks on submarines and nuclear fuel, which have been stuck for months.
+
+14
+00:01:17,779 --> 00:01:24,013
+A senior Korean official said working-level talks could resume early next year.
+
+15
+00:01:24,013 --> 00:01:30,736
+Washington, for its part, is expected to press for progress on ships and investment.
+
+16
+00:01:30,736 --> 00:01:33,524
+He travels with weak numbers at home.
+
+17
+00:01:33,524 --> 00:01:45,941
+Two polls released Wednesday put his approval at 29.8 percent and 29.4 percent, the first readings below 30 since he took office.
+
+18
+00:01:45,941 --> 00:01:47,967
+Second, North Korea.
+
+19
+00:01:47,967 --> 00:01:59,225
+South Korea's military said the North fired several projectiles toward the Yellow Sea at about 4:20 PM Wednesday, Korean time.
+
+20
+00:01:59,225 --> 00:02:06,943
+They included at least one close-range ballistic missile, launched from the Jongju area in the northwest.
+
+21
+00:02:06,943 --> 00:02:13,559
+It was the North's first ballistic missile launch in six days, and the 21st this year.
+
+22
+00:02:13,559 --> 00:02:17,260
+Seoul did not disclose how far the missile flew.
+
+23
+00:02:17,260 --> 00:02:22,119
+The launch came right after the Group of 20 summit ended in Miami.
+
+24
+00:02:22,119 --> 00:02:28,392
+Some analysts read it as a show of force aimed at Washington, Seoul and Tokyo.
+
+25
+00:02:28,392 --> 00:02:32,599
+Others see routine testing meant to improve the weapon.
+
+26
+00:02:32,599 --> 00:02:38,700
+The United States, South Korea and Japan are sharing information on the launch.
+
+27
+00:02:38,700 --> 00:02:46,316
+President Lee had met China's President Xi Jinping in Miami for about 16 minutes the day before.
+
+28
+00:02:46,316 --> 00:02:52,359
+He asked Beijing to play a constructive role for peace on the Korean Peninsula.
+
+29
+00:02:52,359 --> 00:02:55,467
+Third, Hyundai and General Motors.
+
+30
+00:02:55,467 --> 00:03:02,284
+Their plan to develop five new vehicles together has effectively stalled, Korean media report.
+
+31
+00:03:02,284 --> 00:03:06,913
+Four of the vehicles were meant for Central and South America.
+
+32
+00:03:06,913 --> 00:03:11,517
+The fifth was an electric commercial van for North America.
+
+33
+00:03:11,517 --> 00:03:15,153
+The first models were due in 2028.
+
+34
+00:03:15,153 --> 00:03:23,633
+The companies had once expected combined sales of more than 800,000 vehicles a year at full production.
+
+35
+00:03:23,633 --> 00:03:30,171
+Slower demand for electric vehicles and the need to move faster are cited as reasons.
+
+36
+00:03:30,171 --> 00:03:35,178
+Some analysts say Hyundai avoids tying up money in a weak market.
+
+37
+00:03:35,178 --> 00:03:40,757
+Others say it loses a way to share costs and grow in Latin America.
+
+38
+00:03:40,757 --> 00:03:46,687
+Hyundai says talks with GM on other forms of cooperation will continue.
+
+39
+00:03:46,687 --> 00:03:50,235
+Fourth, a nine billion dollar computing deal.
+
+40
+00:03:50,235 --> 00:03:58,118
+Naver, Korea's largest search company, signed contracts on Wednesday with a company backed by Brookfield.
+
+41
+00:03:58,118 --> 00:04:05,989
+The Brookfield side buys the graphics processors, and Naver Cloud runs them and sells the computing power.
+
+42
+00:04:05,989 --> 00:04:13,860
+The plan uses Nvidia chips and starts at 55 megawatts in the first half of 2027.
+
+43
+00:04:13,860 --> 00:04:22,686
+Naver aims to reach 200 megawatts in 2028, and later to expand into Europe and the Middle East.
+
+44
+00:04:22,686 --> 00:04:26,753
+Naver also guarantees the payments under the contract.
+
+45
+00:04:26,753 --> 00:04:31,535
+That means the company carries the risk if customers do not come.
+
+46
+00:04:31,535 --> 00:04:36,417
+On the same day, Naver launched Bird, a personal AI agent.
+
+47
+00:04:36,417 --> 00:04:42,348
+It can compare prices, book a table and plan a route in one conversation.
+
+48
+00:04:42,348 --> 00:04:46,018
+Payments and bookings still need the user's approval.
+
+49
+00:04:46,018 --> 00:04:52,499
+Naver says its direct links to its own services make Bird faster than rival agents.
+
+50
+00:04:52,499 --> 00:04:54,335
+Fifth, the market.
+
+51
+00:04:54,335 --> 00:05:06,151
+The KOSPI fell almost 3 percent on Wednesday morning, then recovered to close at 5,039.69, up 0.59 percent.
+
+52
+00:05:06,151 --> 00:05:11,021
+Foreign investors were net sellers for a ninth straight session.
+
+53
+00:05:11,021 --> 00:05:14,456
+The won weakened to 1,350 per dollar.
+
+54
+00:05:14,456 --> 00:05:21,195
+Even so, more stocks fell than rose, 562 against 300.
+
+55
+00:05:21,195 --> 00:05:25,388
+The rebound came mostly from big chip makers and banks.
+
+56
+00:05:25,388 --> 00:05:27,271
+Sixth, jobs.
+
+57
+00:05:27,271 --> 00:05:35,173
+Korea added 94,000 jobs in November from a year earlier, the smallest gain in five months.
+
+58
+00:05:35,173 --> 00:05:45,284
+The employment rate for people aged 15 to 29 fell to 43.2 percent, its 31st straight monthly decline.
+
+59
+00:05:45,284 --> 00:05:52,030
+For people in their thirties, the rate was 82 percent, a record for November.
+
+60
+00:05:52,030 --> 00:05:56,823
+Officials say young Koreans are starting their first jobs later.
+
+61
+00:05:56,823 --> 00:06:05,310
+Permanent jobs grew by 304,000, while daily work shrank by 105,000.
+
+62
+00:06:05,310 --> 00:06:10,510
+Farming, construction, hotels and restaurants kept losing workers.
+
+63
+00:06:10,510 --> 00:06:16,189
+The government says it will announce new job measures before the end of the year.
+
+64
+00:06:16,189 --> 00:06:19,078
+Now let's go through some common questions.
+
+65
+00:06:19,078 --> 00:06:22,178
+When exactly is the Mar-a-Lago summit?
+
+66
+00:06:22,178 --> 00:06:28,190
+It is planned for Friday, December 18, at 4 PM in Florida.
+
+67
+00:06:28,190 --> 00:06:31,144
+In Korea, that is Saturday morning.
+
+68
+00:06:31,144 --> 00:06:34,036
+What is wartime operational control?
+
+69
+00:06:34,036 --> 00:06:38,211
+It is the authority to command Korean troops in a war.
+
+70
+00:06:38,211 --> 00:06:43,492
+Today it rests with a combined command led by an American general.
+
+71
+00:06:43,492 --> 00:06:45,873
+Seoul wants to take it back.
+
+72
+00:06:45,873 --> 00:06:48,604
+Why does shipbuilding keep coming up?
+
+73
+00:06:48,604 --> 00:06:55,643
+Washington wants more ships built faster, and Korea is one of the world's largest shipbuilders.
+
+74
+00:06:55,643 --> 00:06:58,333
+Why did the missile direction matter?
+
+75
+00:06:58,333 --> 00:07:05,601
+The North usually fires ballistic missiles toward the East Sea, also called the Sea of Japan.
+
+76
+00:07:05,601 --> 00:07:11,997
+This was its first ballistic launch toward the Yellow Sea since October 31.
+
+77
+00:07:11,997 --> 00:07:15,077
+What is a close-range ballistic missile?
+
+78
+00:07:15,077 --> 00:07:24,641
+The term usually covers ballistic missiles with a range of less than 300 kilometers, or about 186 miles.
+
+79
+00:07:24,641 --> 00:07:27,363
+Did Hyundai and GM break up?
+
+80
+00:07:27,363 --> 00:07:29,192
+Not completely.
+
+81
+00:07:29,192 --> 00:07:36,549
+The joint vehicle projects have stopped, but both sides describe broader cooperation as still open.
+
+82
+00:07:36,549 --> 00:07:41,227
+Was 800,000 vehicles a firm production target?
+
+83
+00:07:41,227 --> 00:07:42,657
+No.
+
+84
+00:07:42,657 --> 00:07:50,256
+It was the combined annual sales the two companies hoped for once every model reached full production.
+
+85
+00:07:50,256 --> 00:07:52,911
+Who owns the chips in the Naver deal?
+
+86
+00:07:52,911 --> 00:07:56,644
+A Brookfield-owned company buys and owns them.
+
+87
+00:07:56,644 --> 00:08:00,981
+Naver Cloud operates the equipment and pays usage fees.
+
+88
+00:08:00,981 --> 00:08:04,112
+Can people in the United States use Bird?
+
+89
+00:08:04,112 --> 00:08:11,800
+For now, it is offered to Naver members in Korea aged 19 or older who verify their identity.
+
+90
+00:08:11,800 --> 00:08:14,696
+How reliable are the approval polls?
+
+91
+00:08:14,696 --> 00:08:20,976
+One surveyed 1,000 adults, with a margin of error of 3.1 points.
+
+92
+00:08:20,976 --> 00:08:27,350
+The other surveyed 2,001 adults, with a margin of 2.2 points.
+
+93
+00:08:27,350 --> 00:08:30,450
+Both relied mainly on automated calls.
+
+94
+00:08:30,450 --> 00:08:32,757
+Why did his approval fall?
+
+95
+00:08:32,757 --> 00:08:39,817
+One pollster pointed to the impeachment of the chief justice and a disputed cabinet appointment.
+
+96
+00:08:39,817 --> 00:08:43,560
+Why did stocks recover while foreigners were selling?
+
+97
+00:08:43,560 --> 00:08:53,190
+Korean institutions bought more than 200 billion won of shares, and large chip makers and banks turned higher before noon.
+
+98
+00:08:53,190 --> 00:08:56,816
+To sum up, Friday's meeting is the date to watch.
+
+99
+00:08:56,816 --> 00:09:02,249
+Supporters of the summit see a chance to restart stalled security talks.
+
+100
+00:09:02,249 --> 00:09:06,967
+Skeptics ask what Seoul will be expected to pay in return.
+
+101
+00:09:06,967 --> 00:09:11,542
+Both views are worth keeping in mind as the details come out.
+
+102
+00:09:11,542 --> 00:09:16,566
+If this briefing helped you, please subscribe and leave a like.
