@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:04,717
+Six Korean Stories in 5 Minutes, Dec. 23
+
+2
+00:00:04,717 --> 00:00:11,561
+Here are six stories from Korea for readers in the United States, in about five minutes.
+
+3
+00:00:11,561 --> 00:00:17,990
+First, SK Hynix plans to build an AI test center in San Jose, California.
+
+4
+00:00:17,990 --> 00:00:22,814
+The company makes much of the memory that goes into AI servers.
+
+5
+00:00:22,814 --> 00:00:30,550
+At the new site, it will run its memory together with chips from customers such as Nvidia and AMD.
+
+6
+00:00:30,550 --> 00:00:34,975
+The goal is to find the best match before a product ships.
+
+7
+00:00:34,975 --> 00:00:40,706
+That matters because AI chips are only as fast as the memory next to them.
+
+8
+00:00:40,706 --> 00:00:48,220
+The center will go into a building the company bought in April for 49.5 million dollars.
+
+9
+00:00:48,220 --> 00:00:51,897
+It will start small and grow step by step.
+
+10
+00:00:51,897 --> 00:00:58,300
+Supporters say working next to customers will speed up the next generation of chips.
+
+11
+00:00:58,300 --> 00:01:03,425
+Some in Korea worry that good research jobs are moving overseas.
+
+12
+00:01:03,425 --> 00:01:08,232
+Second, Korean stocks fell 2.2 percent on Tuesday.
+
+13
+00:01:08,232 --> 00:01:12,629
+A day earlier, they had jumped 2.7 percent.
+
+14
+00:01:12,629 --> 00:01:18,445
+The main index closed at 5,173 points.
+
+15
+00:01:18,445 --> 00:01:24,979
+The change came after the American House passed tighter rules on chip exports to China.
+
+16
+00:01:24,979 --> 00:01:31,212
+Samsung and SK Hynix both run factories in China, so investors got nervous.
+
+17
+00:01:31,212 --> 00:01:37,462
+Foreign investors sold more than 800 million dollars in shares in one day.
+
+18
+00:01:37,462 --> 00:01:43,996
+Seoul’s trade ministry met with chip companies on Tuesday to study the possible impact.
+
+19
+00:01:43,996 --> 00:01:48,585
+Third, oil prices jumped more than three percent on Tuesday.
+
+20
+00:01:48,585 --> 00:01:54,708
+Brent crude reached almost 94 dollars a barrel, the highest in three weeks.
+
+21
+00:01:54,708 --> 00:01:59,698
+At least four tankers have been attacked in Gulf waters this week.
+
+22
+00:01:59,698 --> 00:02:05,430
+Iran also blamed Washington for a strike in Iraq that killed three Iranians.
+
+23
+00:02:05,430 --> 00:02:08,467
+American media reported that a U.S.
+
+24
+00:02:08,467 --> 00:02:14,073
+drone carried out the strike, but the military has not said so in public.
+
+25
+00:02:14,073 --> 00:02:17,939
+Iran's security chief warned of painful revenge.
+
+26
+00:02:17,939 --> 00:02:22,979
+For now, ships are still moving, but insurance costs are rising.
+
+27
+00:02:22,979 --> 00:02:29,738
+Fourth, the Korean government expects the economy to grow 3.9 percent next year.
+
+28
+00:02:29,738 --> 00:02:33,161
+That would be the fastest pace in six years.
+
+29
+00:02:33,161 --> 00:02:41,021
+It plans to spend 50 trillion won, about 37 billion dollars, on jobs, loans and housing.
+
+30
+00:02:41,021 --> 00:02:45,821
+Officials say about seven million people will get some help.
+
+31
+00:02:45,821 --> 00:02:51,991
+Young renters will find it easier to borrow, and tax credits for rent will grow.
+
+32
+00:02:51,991 --> 00:02:58,611
+The government also plans one and a half million public jobs, most of them for older people.
+
+33
+00:02:58,611 --> 00:03:05,446
+The International Monetary Fund is more careful, and expects 3.3 percent.
+
+34
+00:03:05,446 --> 00:03:10,656
+Backers say the profits from chips should reach ordinary families.
+
+35
+00:03:10,656 --> 00:03:16,447
+Critics say short public jobs and more loans will not fix deeper problems.
+
+36
+00:03:16,447 --> 00:03:23,583
+Fifth, students at Seoul National University voted against the impeachment of the chief justice.
+
+37
+00:03:23,583 --> 00:03:32,433
+Of the 2,410 students there, 2,310 voted in favor of the statement.
+
+38
+00:03:32,433 --> 00:03:39,527
+Students at Yonsei University debated through the night, and voted just after six in the morning.
+
+39
+00:03:39,527 --> 00:03:46,790
+Some asked whether the country was really in danger, while others said the courts had failed first.
+
+40
+00:03:46,790 --> 00:03:52,514
+Pusan National University held its first student assembly in eight years.
+
+41
+00:03:52,514 --> 00:03:58,049
+Today, students plan to march from Sinchon to the National Assembly.
+
+42
+00:03:58,049 --> 00:04:04,199
+Sixth, North Korea's economy grew an estimated 3.5 percent last year.
+
+43
+00:04:04,199 --> 00:04:07,886
+It is the third year in a row above three percent.
+
+44
+00:04:07,886 --> 00:04:12,847
+Construction and mining did well, and better weather helped farms.
+
+45
+00:04:12,847 --> 00:04:18,041
+The average income in the North is about one twenty-eighth of the South's.
+
+46
+00:04:18,041 --> 00:04:22,358
+China accounts for 98 percent of the North's trade.
+
+47
+00:04:22,358 --> 00:04:27,610
+Should Korean companies do more of their research in the United States?
+
+48
+00:04:27,610 --> 00:04:32,434
+Tell us in the comments, and please subscribe and like.

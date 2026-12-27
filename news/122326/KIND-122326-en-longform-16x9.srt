@@ -1,0 +1,435 @@
+1
+00:00:00,000 --> 00:00:05,734
+KIND Dec. 23: A Chip Lab in San Jose, a Vote in Seoul
+
+2
+00:00:05,734 --> 00:00:17,056
+Today is Wednesday, December 23, 2026. Here are six Korean stories that matter to readers in the United States, one at a time.
+
+3
+00:00:17,056 --> 00:00:21,715
+A Korean company is setting up a new home in Silicon Valley.
+
+4
+00:00:21,715 --> 00:00:27,244
+On the same day, a vote in Washington shook the stock market in Seoul.
+
+5
+00:00:27,244 --> 00:00:30,953
+The two countries are more closely linked than ever.
+
+6
+00:00:30,953 --> 00:00:35,945
+We will also visit a university lawn where students voted at dawn.
+
+7
+00:00:35,945 --> 00:00:38,846
+Here is what happened, step by step.
+
+8
+00:00:38,846 --> 00:00:45,276
+First, SK Hynix plans to build an AI test center in San Jose, California.
+
+9
+00:00:45,276 --> 00:00:50,100
+The company makes much of the memory that goes into AI servers.
+
+10
+00:00:50,100 --> 00:00:57,835
+At the new site, it will run its memory together with chips from customers such as Nvidia and AMD.
+
+11
+00:00:57,835 --> 00:01:02,260
+The goal is to find the best match before a product ships.
+
+12
+00:01:02,260 --> 00:01:07,992
+That matters because AI chips are only as fast as the memory next to them.
+
+13
+00:01:07,992 --> 00:01:15,505
+The center will go into a building the company bought in April for 49.5 million dollars.
+
+14
+00:01:15,505 --> 00:01:19,182
+It will start small and grow step by step.
+
+15
+00:01:19,182 --> 00:01:22,527
+It is a place for testing, not a factory.
+
+16
+00:01:22,527 --> 00:01:25,418
+Hiring for the site has already begun.
+
+17
+00:01:25,418 --> 00:01:32,292
+The company also set up new teams this month, each focused on one big American customer.
+
+18
+00:01:32,292 --> 00:01:38,882
+In October, it moved one of its top engineers to the United States to lead the work there.
+
+19
+00:01:38,882 --> 00:01:45,286
+Supporters say working next to customers will speed up the next generation of chips.
+
+20
+00:01:45,286 --> 00:01:50,411
+Some in Korea worry that good research jobs are moving overseas.
+
+21
+00:01:50,411 --> 00:01:55,218
+Second, Korean stocks fell 2.2 percent on Tuesday.
+
+22
+00:01:55,218 --> 00:01:59,615
+A day earlier, they had jumped 2.7 percent.
+
+23
+00:01:59,615 --> 00:02:05,431
+The main index closed at 5,173 points.
+
+24
+00:02:05,431 --> 00:02:11,964
+The change came after the American House passed tighter rules on chip exports to China.
+
+25
+00:02:11,964 --> 00:02:18,198
+Samsung and SK Hynix both run factories in China, so investors got nervous.
+
+26
+00:02:18,198 --> 00:02:24,447
+Foreign investors sold more than 800 million dollars in shares in one day.
+
+27
+00:02:24,447 --> 00:02:30,833
+The won also slipped, to about 1,339 per dollar.
+
+28
+00:02:30,833 --> 00:02:36,112
+A weaker won makes imported fuel and food more expensive in Korea.
+
+29
+00:02:36,112 --> 00:02:39,645
+The bill still needs President Trump's signature.
+
+30
+00:02:39,645 --> 00:02:46,180
+Seoul’s trade ministry met with chip companies on Tuesday to study the possible impact.
+
+31
+00:02:46,180 --> 00:02:49,907
+Officials say the exact limits are not clear yet.
+
+32
+00:02:49,907 --> 00:02:55,964
+Some analysts call it a short pause, since chip exports are still at a record.
+
+33
+00:02:55,964 --> 00:03:01,525
+Others point out that foreigners have been selling for almost three weeks.
+
+34
+00:03:01,525 --> 00:03:06,114
+Third, oil prices jumped more than three percent on Tuesday.
+
+35
+00:03:06,114 --> 00:03:12,237
+Brent crude reached almost 94 dollars a barrel, the highest in three weeks.
+
+36
+00:03:12,237 --> 00:03:17,227
+At least four tankers have been attacked in Gulf waters this week.
+
+37
+00:03:17,227 --> 00:03:22,960
+Iran also blamed Washington for a strike in Iraq that killed three Iranians.
+
+38
+00:03:22,960 --> 00:03:25,996
+American media reported that a U.S.
+
+39
+00:03:25,996 --> 00:03:31,602
+drone carried out the strike, but the military has not said so in public.
+
+40
+00:03:31,602 --> 00:03:35,468
+Iran's security chief warned of painful revenge.
+
+41
+00:03:35,468 --> 00:03:40,508
+For now, ships are still moving, but insurance costs are rising.
+
+42
+00:03:40,508 --> 00:03:46,642
+Korea buys almost all of its oil from abroad, and much of it comes from the Gulf.
+
+43
+00:03:46,642 --> 00:03:51,584
+That is why news from the Gulf reaches Korean families so quickly.
+
+44
+00:03:51,584 --> 00:03:55,234
+Some experts expect talks to calm the market.
+
+45
+00:03:55,234 --> 00:04:01,214
+Others warn that one more attack could push prices above 100 dollars.
+
+46
+00:04:01,214 --> 00:04:07,974
+Fourth, the Korean government expects the economy to grow 3.9 percent next year.
+
+47
+00:04:07,974 --> 00:04:11,396
+That would be the fastest pace in six years.
+
+48
+00:04:11,396 --> 00:04:19,256
+It plans to spend 50 trillion won, about 37 billion dollars, on jobs, loans and housing.
+
+49
+00:04:19,256 --> 00:04:24,056
+Officials say about seven million people will get some help.
+
+50
+00:04:24,056 --> 00:04:30,226
+Young renters will find it easier to borrow, and tax credits for rent will grow.
+
+51
+00:04:30,226 --> 00:04:36,846
+The government also plans one and a half million public jobs, most of them for older people.
+
+52
+00:04:36,846 --> 00:04:43,681
+The International Monetary Fund is more careful, and expects 3.3 percent.
+
+53
+00:04:43,681 --> 00:04:49,901
+Prices are expected to rise 2.4 percent, a little slower than this year.
+
+54
+00:04:49,901 --> 00:04:55,110
+Backers say the profits from chips should reach ordinary families.
+
+55
+00:04:55,110 --> 00:05:00,902
+Critics say short public jobs and more loans will not fix deeper problems.
+
+56
+00:05:00,902 --> 00:05:08,038
+Fifth, students at Seoul National University voted against the impeachment of the chief justice.
+
+57
+00:05:08,038 --> 00:05:16,888
+Of the 2,410 students there, 2,310 voted in favor of the statement.
+
+58
+00:05:16,888 --> 00:05:23,982
+Students at Yonsei University debated through the night, and voted just after six in the morning.
+
+59
+00:05:23,982 --> 00:05:31,244
+Some asked whether the country was really in danger, while others said the courts had failed first.
+
+60
+00:05:31,244 --> 00:05:36,968
+Pusan National University held its first student assembly in eight years.
+
+61
+00:05:36,968 --> 00:05:42,504
+Today, students plan to march from Sinchon to the National Assembly.
+
+62
+00:05:42,504 --> 00:05:46,346
+The organizers expect about five thousand people.
+
+63
+00:05:46,346 --> 00:05:50,366
+Police have prepared traffic controls along the route.
+
+64
+00:05:50,366 --> 00:05:55,376
+Supporters say courts must stay free from political pressure.
+
+65
+00:05:55,376 --> 00:06:03,295
+Some students answered that the chief justice failed his duty during the 2024 martial law crisis.
+
+66
+00:06:03,295 --> 00:06:09,444
+Sixth, North Korea's economy grew an estimated 3.5 percent last year.
+
+67
+00:06:09,444 --> 00:06:13,131
+It is the third year in a row above three percent.
+
+68
+00:06:13,131 --> 00:06:18,092
+Construction and mining did well, and better weather helped farms.
+
+69
+00:06:18,092 --> 00:06:23,287
+The average income in the North is about one twenty-eighth of the South's.
+
+70
+00:06:23,287 --> 00:06:27,603
+China accounts for 98 percent of the North's trade.
+
+71
+00:06:27,603 --> 00:06:32,796
+Its largest export is wigs and other hair products made by hand.
+
+72
+00:06:32,796 --> 00:06:37,018
+South Korea's economy is still 57 times larger.
+
+73
+00:06:37,018 --> 00:06:41,018
+Some see room for the North to feed its people better.
+
+74
+00:06:41,018 --> 00:06:45,114
+Others worry that the extra money goes into weapons.
+
+75
+00:06:45,114 --> 00:06:48,852
+Is SK Hynix building a factory in San Jose?
+
+76
+00:06:48,852 --> 00:06:50,331
+No.
+
+77
+00:06:50,331 --> 00:06:55,079
+It is a test center where memory and AI chips run together.
+
+78
+00:06:55,079 --> 00:06:59,970
+Its chip packaging plant is a separate project in Indiana.
+
+79
+00:06:59,970 --> 00:07:03,183
+Will the center create jobs in California?
+
+80
+00:07:03,183 --> 00:07:07,583
+Yes, the company is hiring people to build and run it.
+
+81
+00:07:07,583 --> 00:07:10,233
+It has not given a total number.
+
+82
+00:07:10,233 --> 00:07:12,566
+Why did Korean stocks fall?
+
+83
+00:07:12,566 --> 00:07:20,325
+Investors worried about new American limits on chip exports to China, and foreigners sold heavily.
+
+84
+00:07:20,325 --> 00:07:22,437
+Is the chip bill law now?
+
+85
+00:07:22,437 --> 00:07:24,171
+Not yet.
+
+86
+00:07:24,171 --> 00:07:29,091
+It has passed Congress and is waiting for the president's signature.
+
+87
+00:07:29,091 --> 00:07:32,339
+Will gas prices rise in the United States?
+
+88
+00:07:32,339 --> 00:07:34,771
+They may, if crude stays high.
+
+89
+00:07:34,771 --> 00:07:38,775
+It usually takes a few weeks to show up at the pump.
+
+90
+00:07:38,775 --> 00:07:41,371
+What will Korea spend the money on?
+
+91
+00:07:41,371 --> 00:07:46,588
+Public jobs, low-interest loans, rent support and public housing.
+
+92
+00:07:46,588 --> 00:07:49,270
+Why are Korean students voting?
+
+93
+00:07:49,270 --> 00:07:55,111
+They want to state an official position on the impeachment of the chief justice.
+
+94
+00:07:55,111 --> 00:07:57,921
+Does a student vote have legal power?
+
+95
+00:07:57,921 --> 00:07:59,400
+No.
+
+96
+00:07:59,400 --> 00:08:03,208
+The Constitutional Court alone will decide the case.
+
+97
+00:08:03,208 --> 00:08:06,369
+How does Seoul measure North Korea's economy?
+
+98
+00:08:06,369 --> 00:08:14,309
+The North does not publish full data, so experts estimate it from trade, satellite images and other signs.
+
+99
+00:08:14,309 --> 00:08:17,139
+Is Christmas a holiday in Korea?
+
+100
+00:08:17,139 --> 00:08:18,634
+Yes.
+
+101
+00:08:18,634 --> 00:08:25,731
+December 25 is a national holiday, and many couples and families go out together.
+
+102
+00:08:25,731 --> 00:08:33,234
+To sum up, a new lab in California and a vote in Congress both moved Korean business this week.
+
+103
+00:08:33,234 --> 00:08:36,973
+Politics on campus is heating up at the same time.
+
+104
+00:08:36,973 --> 00:08:41,685
+And higher oil prices could touch both countries in the new year.
+
+105
+00:08:41,685 --> 00:08:46,585
+Tomorrow, we will look at which public agencies must leave Seoul.
+
+106
+00:08:46,585 --> 00:08:49,678
+We will also report on the student march.
+
+107
+00:08:49,678 --> 00:08:54,432
+Christmas is close, so we will also look for some warmer news.
+
+108
+00:08:54,432 --> 00:08:57,715
+Thank you for spending these minutes with us.
+
+109
+00:08:57,715 --> 00:09:02,822
+If this briefing helped you, please subscribe and leave a like.
