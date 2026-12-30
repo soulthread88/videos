@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:04,696
+Six Korean Stories in 5 Minutes, Dec. 28
+
+2
+00:00:04,696 --> 00:00:11,540
+Here are six stories from Korea for readers in the United States, in about five minutes.
+
+3
+00:00:11,540 --> 00:00:17,678
+First, President Trump changed his mind about the bill on chip exports to China.
+
+4
+00:00:17,678 --> 00:00:23,465
+On Sunday he said he will not sign it, only three days after saying he would.
+
+5
+00:00:23,465 --> 00:00:28,921
+He will not veto it either, so the bill becomes law on January 1.
+
+6
+00:00:28,921 --> 00:00:34,909
+He wrote that the bill hurts relations with China and will cost American farmers.
+
+7
+00:00:34,909 --> 00:00:41,545
+He said China had been ready to double its purchases of soybeans, wheat, corn and pork.
+
+8
+00:00:41,545 --> 00:00:45,920
+Congress passed the bill without a single vote against it.
+
+9
+00:00:45,920 --> 00:00:52,590
+It puts limits on the most advanced AI chips into law, and gives lawmakers more say.
+
+10
+00:00:52,590 --> 00:00:58,094
+Supporters say the rules protect American security and slow a rival.
+
+11
+00:00:58,094 --> 00:01:03,183
+Critics say China will simply learn to make its own chips faster.
+
+12
+00:01:03,183 --> 00:01:09,105
+Second, President Lee says work on Korea's nuclear-powered submarine has begun.
+
+13
+00:01:09,105 --> 00:01:15,203
+Next year's budget sets aside about 72 million dollars for detailed design.
+
+14
+00:01:15,203 --> 00:01:21,904
+The missing piece is fuel, because the enriched uranium has to come from the United States.
+
+15
+00:01:21,904 --> 00:01:27,981
+Officials from the two countries met once in June, and have not met on this since.
+
+16
+00:01:27,981 --> 00:01:36,610
+Seoul has linked the pace of the talks to its promise to invest 350 billion dollars in America.
+
+17
+00:01:36,610 --> 00:01:44,351
+Lee says the fuel will only be needed in the mid-2030s, when the first boat is finished.
+
+18
+00:01:44,351 --> 00:01:51,344
+Supporters say such boats can stay under water for weeks and watch North Korean submarines.
+
+19
+00:01:51,344 --> 00:01:56,661
+Others say it is risky to design the boat before the fuel is agreed.
+
+20
+00:01:56,661 --> 00:02:04,692
+Third, North Korean hackers used American AI services to steal money, the Wall Street Journal reports.
+
+21
+00:02:04,692 --> 00:02:10,683
+They took over a person's account, and invited that person's friends to a video call.
+
+22
+00:02:10,683 --> 00:02:16,617
+The picture worked, but there was no sound, and they offered a file to fix it.
+
+23
+00:02:16,617 --> 00:02:20,729
+The file was malware, and it emptied digital wallets.
+
+24
+00:02:20,729 --> 00:02:26,162
+The FBI says more than 400 million dollars was stolen this way.
+
+25
+00:02:26,162 --> 00:02:31,041
+The newspaper studied a year of the hackers' own browsing records.
+
+26
+00:02:31,041 --> 00:02:37,895
+They used Gemini, ChatGPT, Claude and Grok to choose targets and sort stolen data.
+
+27
+00:02:37,895 --> 00:02:43,422
+Fourth, students are speaking up about the impeachment of the chief justice.
+
+28
+00:02:43,422 --> 00:02:49,903
+Student bodies at 22 universities have now passed resolutions against it.
+
+29
+00:02:49,903 --> 00:02:58,417
+At one school in Seoul, more than 1,700 people voted outdoors, at 14 degrees Fahrenheit.
+
+30
+00:02:58,417 --> 00:03:04,946
+On Sunday, high school students marched to the National Assembly in their uniforms.
+
+31
+00:03:04,946 --> 00:03:10,538
+News outlets gave different numbers for that march, from two to three thousand.
+
+32
+00:03:10,538 --> 00:03:18,334
+Not everyone agreed, and one student said the court stayed silent during martial law in 2024.
+
+33
+00:03:18,334 --> 00:03:22,648
+The Constitutional Court holds its first hearing tomorrow.
+
+34
+00:03:22,648 --> 00:03:29,321
+Fifth, SK Hynix says it has started mass production of its next AI memory chip.
+
+35
+00:03:29,321 --> 00:03:35,171
+It is the seventh generation of high bandwidth memory, stacked eight layers high.
+
+36
+00:03:35,171 --> 00:03:40,526
+The company says power efficiency improved by more than 20 percent.
+
+37
+00:03:40,526 --> 00:03:46,665
+It had planned to start early next year, but customers wanted this version sooner.
+
+38
+00:03:46,665 --> 00:03:51,442
+This memory sits next to the processors that run AI services.
+
+39
+00:03:51,442 --> 00:03:56,100
+Sixth, take care on the roads and sidewalks in Korea today.
+
+40
+00:03:56,100 --> 00:04:01,472
+Up to three inches of snow was forecast around Seoul by this morning.
+
+41
+00:04:01,472 --> 00:04:07,392
+In the southwest, the town of Gochang got more than 18 inches over the weekend.
+
+42
+00:04:07,392 --> 00:04:11,116
+Watch for black ice on bridges and near tunnels.
+
+43
+00:04:11,116 --> 00:04:14,591
+The good news is that the deep freeze is ending.
+
+44
+00:04:14,591 --> 00:04:21,569
+Saturday was the coldest day of the season, and wind made Seoul feel like five below zero.
+
+45
+00:04:21,569 --> 00:04:27,424
+Highs today should reach between 32 and 46 degrees Fahrenheit.
+
+46
+00:04:27,424 --> 00:04:31,905
+Should allies be asked to follow American rules on chips?
+
+47
+00:04:31,905 --> 00:04:36,729
+Tell us in the comments, and please subscribe and like.

@@ -1,0 +1,435 @@
+1
+00:00:00,000 --> 00:00:04,700
+KIND Dec. 28: The Chip Bill Trump Won’t Sign
+
+2
+00:00:04,700 --> 00:00:16,718
+Today is Monday, December 28, 2026. Here are six Korean stories from the weekend that matter to readers in the United States, one at a time.
+
+3
+00:00:16,718 --> 00:00:20,177
+Good morning from a white and slippery Seoul.
+
+4
+00:00:20,177 --> 00:00:23,583
+It is the last Monday of 2026.
+
+5
+00:00:23,583 --> 00:00:28,978
+Over the weekend, Washington made news that Korean factories will feel.
+
+6
+00:00:28,978 --> 00:00:32,427
+Hackers from the North were in the headlines too.
+
+7
+00:00:32,427 --> 00:00:34,928
+Let's take the stories in order.
+
+8
+00:00:34,928 --> 00:00:41,066
+First, President Trump changed his mind about the bill on chip exports to China.
+
+9
+00:00:41,066 --> 00:00:46,853
+On Sunday he said he will not sign it, only three days after saying he would.
+
+10
+00:00:46,853 --> 00:00:52,309
+He will not veto it either, so the bill becomes law on January 1.
+
+11
+00:00:52,309 --> 00:00:58,298
+He wrote that the bill hurts relations with China and will cost American farmers.
+
+12
+00:00:58,298 --> 00:01:04,934
+He said China had been ready to double its purchases of soybeans, wheat, corn and pork.
+
+13
+00:01:04,934 --> 00:01:09,309
+Congress passed the bill without a single vote against it.
+
+14
+00:01:09,309 --> 00:01:14,791
+His other worry is Taiwan, which makes most of the world's advanced chips.
+
+15
+00:01:14,791 --> 00:01:19,695
+He argued that cutting China off could push it toward the island.
+
+16
+00:01:19,695 --> 00:01:26,365
+It puts limits on the most advanced AI chips into law, and gives lawmakers more say.
+
+17
+00:01:26,365 --> 00:01:31,395
+It also asks allies to hold back the machines used to make chips.
+
+18
+00:01:31,395 --> 00:01:35,958
+Samsung and SK Hynix both run large factories in China.
+
+19
+00:01:35,958 --> 00:01:41,911
+Those existing plants get a partial exemption, but upgrading them will be hard.
+
+20
+00:01:41,911 --> 00:01:48,476
+Korean shares in the chip business fell last week as traders waited for this decision.
+
+21
+00:01:48,476 --> 00:01:53,980
+Supporters say the rules protect American security and slow a rival.
+
+22
+00:01:53,980 --> 00:01:59,069
+Critics say China will simply learn to make its own chips faster.
+
+23
+00:01:59,069 --> 00:02:04,991
+Second, President Lee says work on Korea's nuclear-powered submarine has begun.
+
+24
+00:02:04,991 --> 00:02:11,089
+Next year's budget sets aside about 72 million dollars for detailed design.
+
+25
+00:02:11,089 --> 00:02:17,790
+The missing piece is fuel, because the enriched uranium has to come from the United States.
+
+26
+00:02:17,790 --> 00:02:23,867
+Officials from the two countries met once in June, and have not met on this since.
+
+27
+00:02:23,867 --> 00:02:32,496
+Seoul has linked the pace of the talks to its promise to invest 350 billion dollars in America.
+
+28
+00:02:32,496 --> 00:02:40,237
+Lee says the fuel will only be needed in the mid-2030s, when the first boat is finished.
+
+29
+00:02:40,237 --> 00:02:46,228
+These boats would run on nuclear power, but would not carry nuclear weapons.
+
+30
+00:02:46,228 --> 00:02:53,746
+North Korea has criticized the plan, and it is working on a nuclear-powered submarine of its own.
+
+31
+00:02:53,746 --> 00:02:59,875
+A bill to support the program has been waiting in Korea's parliament since September.
+
+32
+00:02:59,875 --> 00:03:05,806
+Scholars in China warn that the plan could start an arms race in the region.
+
+33
+00:03:05,806 --> 00:03:12,800
+Supporters say such boats can stay under water for weeks and watch North Korean submarines.
+
+34
+00:03:12,800 --> 00:03:18,117
+Others say it is risky to design the boat before the fuel is agreed.
+
+35
+00:03:18,117 --> 00:03:26,148
+Third, North Korean hackers used American AI services to steal money, the Wall Street Journal reports.
+
+36
+00:03:26,148 --> 00:03:32,139
+They took over a person's account, and invited that person's friends to a video call.
+
+37
+00:03:32,139 --> 00:03:38,073
+The picture worked, but there was no sound, and they offered a file to fix it.
+
+38
+00:03:38,073 --> 00:03:42,185
+The file was malware, and it emptied digital wallets.
+
+39
+00:03:42,185 --> 00:03:47,618
+The FBI says more than 400 million dollars was stolen this way.
+
+40
+00:03:47,618 --> 00:03:52,497
+The newspaper studied a year of the hackers' own browsing records.
+
+41
+00:03:52,497 --> 00:03:59,350
+They used Gemini, ChatGPT, Claude and Grok to choose targets and sort stolen data.
+
+42
+00:03:59,350 --> 00:04:05,551
+At least five people at Binance, the largest crypto exchange, were among the victims.
+
+43
+00:04:05,551 --> 00:04:08,112
+Two of them were senior managers.
+
+44
+00:04:08,112 --> 00:04:13,919
+The hackers pretended to be about 900 different people in the business.
+
+45
+00:04:13,919 --> 00:04:20,029
+If someone asks you to install something during a call, hang up and phone them yourself.
+
+46
+00:04:20,029 --> 00:04:26,344
+Some experts say AI companies should share warning signs with the police faster.
+
+47
+00:04:26,344 --> 00:04:31,697
+Others worry that stricter checks would also watch ordinary users.
+
+48
+00:04:31,697 --> 00:04:37,224
+Fourth, students are speaking up about the impeachment of the chief justice.
+
+49
+00:04:37,224 --> 00:04:43,706
+Student bodies at 22 universities have now passed resolutions against it.
+
+50
+00:04:43,706 --> 00:04:52,219
+At one school in Seoul, more than 1,700 people voted outdoors, at 14 degrees Fahrenheit.
+
+51
+00:04:52,219 --> 00:04:58,749
+On Sunday, high school students marched to the National Assembly in their uniforms.
+
+52
+00:04:58,749 --> 00:05:04,340
+News outlets gave different numbers for that march, from two to three thousand.
+
+53
+00:05:04,340 --> 00:05:12,136
+Not everyone agreed, and one student said the court stayed silent during martial law in 2024.
+
+54
+00:05:12,136 --> 00:05:16,981
+It was the first meeting of its kind at that school in ten years.
+
+55
+00:05:16,981 --> 00:05:22,755
+The university set up heaters, and students wrapped themselves in blankets.
+
+56
+00:05:22,755 --> 00:05:27,971
+The ruling party says parliament followed the steps in the constitution.
+
+57
+00:05:27,971 --> 00:05:32,285
+The Constitutional Court holds its first hearing tomorrow.
+
+58
+00:05:32,285 --> 00:05:35,921
+Some see young people learning to debate and vote.
+
+59
+00:05:35,921 --> 00:05:40,982
+Others say street pressure should stay away from a court case.
+
+60
+00:05:40,982 --> 00:05:47,656
+Fifth, SK Hynix says it has started mass production of its next AI memory chip.
+
+61
+00:05:47,656 --> 00:05:53,506
+It is the seventh generation of high bandwidth memory, stacked eight layers high.
+
+62
+00:05:53,506 --> 00:05:58,861
+The company says power efficiency improved by more than 20 percent.
+
+63
+00:05:58,861 --> 00:06:05,000
+It had planned to start early next year, but customers wanted this version sooner.
+
+64
+00:06:05,000 --> 00:06:09,776
+This memory sits next to the processors that run AI services.
+
+65
+00:06:09,776 --> 00:06:12,847
+Each stack holds 32 gigabytes.
+
+66
+00:06:12,847 --> 00:06:18,592
+A taller version, with twelve layers, went to customers as a sample in June.
+
+67
+00:06:18,592 --> 00:06:23,469
+The company is also building a chip packaging plant in Indiana.
+
+68
+00:06:23,469 --> 00:06:28,142
+Fans of the company say it is keeping its lead over rivals.
+
+69
+00:06:28,142 --> 00:06:32,813
+Skeptics say orders could shrink if AI spending slows down.
+
+70
+00:06:32,813 --> 00:06:37,471
+Sixth, take care on the roads and sidewalks in Korea today.
+
+71
+00:06:37,471 --> 00:06:42,843
+Up to three inches of snow was forecast around Seoul by this morning.
+
+72
+00:06:42,843 --> 00:06:48,763
+In the southwest, the town of Gochang got more than 18 inches over the weekend.
+
+73
+00:06:48,763 --> 00:06:52,486
+Watch for black ice on bridges and near tunnels.
+
+74
+00:06:52,486 --> 00:06:55,961
+The good news is that the deep freeze is ending.
+
+75
+00:06:55,961 --> 00:07:02,940
+Saturday was the coldest day of the season, and wind made Seoul feel like five below zero.
+
+76
+00:07:02,940 --> 00:07:08,795
+Highs today should reach between 32 and 46 degrees Fahrenheit.
+
+77
+00:07:08,795 --> 00:07:14,853
+Snow that melts by day can freeze again at night, so wear shoes with a good grip.
+
+78
+00:07:14,853 --> 00:07:18,167
+How can a bill become law without a signature?
+
+79
+00:07:18,167 --> 00:07:24,261
+If the president does not veto it within the time allowed, it becomes law on its own.
+
+80
+00:07:24,261 --> 00:07:28,180
+Will the chip law raise prices in the United States?
+
+81
+00:07:28,180 --> 00:07:29,969
+Not directly.
+
+82
+00:07:29,969 --> 00:07:32,201
+It limits exports.
+
+83
+00:07:32,201 --> 00:07:37,084
+Prices could change if China answers with limits on rare metals.
+
+84
+00:07:37,084 --> 00:07:39,872
+Is Korea building nuclear weapons?
+
+85
+00:07:39,872 --> 00:07:41,351
+No.
+
+86
+00:07:41,351 --> 00:07:47,635
+The plan is for submarines that run on a reactor and carry conventional weapons.
+
+87
+00:07:47,635 --> 00:07:50,327
+Why does Korea need American fuel?
+
+88
+00:07:50,327 --> 00:07:57,920
+Korea does not enrich uranium itself, and its agreement with Washington covers only civilian use.
+
+89
+00:07:57,920 --> 00:08:00,860
+How can I check a strange video call?
+
+90
+00:08:00,860 --> 00:08:05,346
+Hang up, and call the person on a number you already know.
+
+91
+00:08:05,346 --> 00:08:08,277
+When will the impeachment case be decided?
+
+92
+00:08:08,277 --> 00:08:10,214
+There is no date yet.
+
+93
+00:08:10,214 --> 00:08:14,025
+The first hearing is tomorrow, December 29.
+
+94
+00:08:14,025 --> 00:08:16,366
+Who uses this kind of memory?
+
+95
+00:08:16,366 --> 00:08:20,532
+Companies that build AI computers and data centers.
+
+96
+00:08:20,532 --> 00:08:22,767
+Are flights to Jeju running?
+
+97
+00:08:22,767 --> 00:08:25,312
+Many were canceled on Saturday.
+
+98
+00:08:25,312 --> 00:08:27,703
+Check with your airline today.
+
+99
+00:08:27,703 --> 00:08:30,733
+Is the Korean stock market open this week?
+
+100
+00:08:30,733 --> 00:08:32,893
+Yes, through Wednesday.
+
+101
+00:08:32,893 --> 00:08:36,416
+It is closed on Thursday and on New Year's Day.
+
+102
+00:08:36,416 --> 00:08:39,535
+Is New Year's Day a big holiday in Korea?
+
+103
+00:08:39,535 --> 00:08:45,980
+It is a day off, but the bigger family holiday is the Lunar New Year, in February.
+
+104
+00:08:45,980 --> 00:08:51,220
+To sum up, the chip bill becomes law on New Year's Day, signed or not.
+
+105
+00:08:51,220 --> 00:08:56,149
+Korea's submarine plan is moving, but the fuel depends on Washington.
+
+106
+00:08:56,149 --> 00:09:01,706
+And an old trick, a stranger who sounds like a friend, now has new tools.
+
+107
+00:09:01,706 --> 00:09:04,237
+Stay warm, and walk carefully.
+
+108
+00:09:04,237 --> 00:09:06,969
+Thank you for starting the week with us.
+
+109
+00:09:06,969 --> 00:09:12,077
+If this briefing helped you, please subscribe and leave a like.
