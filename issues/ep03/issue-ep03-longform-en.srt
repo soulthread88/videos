@@ -1,0 +1,407 @@
+1
+00:00:02,583 --> 00:00:07,500
+If you dislike a verdict, can you file a criminal complaint against the judge?
+
+2
+00:00:07,500 --> 00:00:15,583
+On March 12, 2026, South Korea added a new offense to its Criminal Act: law distortion.
+
+3
+00:00:15,583 --> 00:00:21,958
+Judges, prosecutors and investigators who knowingly bend the law face up to 10 years in prison.
+
+4
+00:00:21,958 --> 00:00:28,500
+Supporters say officials can finally be held to account. Critics fear a chilling effect on the courts.
+
+5
+00:00:28,500 --> 00:00:36,041
+Today we go through the text, the numbers and both sides of the debate, as of late December 2026.
+
+6
+00:00:36,041 --> 00:00:40,791
+Article 123-2 covers three groups of people.
+
+7
+00:00:40,791 --> 00:00:48,625
+They are judges in criminal cases, prosecutors who bring charges, and anyone who investigates crimes.
+
+8
+00:00:48,625 --> 00:00:51,625
+Three kinds of conduct are banned.
+
+9
+00:00:51,625 --> 00:00:59,208
+First, knowingly applying a law that does not fit, or leaving out one that does, to sway the outcome.
+
+10
+00:00:59,208 --> 00:01:04,708
+Second, destroying or faking evidence, or using evidence known to be fake.
+
+11
+00:01:04,708 --> 00:01:14,583
+Third, gathering evidence by violence, threats or deceit, or finding guilt while knowing there is no lawful evidence.
+
+12
+00:01:14,583 --> 00:01:20,875
+The penalty is up to 10 years in prison and up to 10 years' loss of civil qualifications.
+
+13
+00:01:20,875 --> 00:01:24,000
+No. A case has to pass through three gates.
+
+14
+00:01:24,000 --> 00:01:29,416
+It must be a criminal case. Civil and administrative trials are excluded.
+
+15
+00:01:29,416 --> 00:01:35,000
+The act must be knowing and deliberate. An honest mistake does not count.
+
+16
+00:01:35,000 --> 00:01:40,833
+And there must be a purpose: to give someone an unfair benefit or to harm someone.
+
+17
+00:01:40,833 --> 00:01:46,583
+The law also says that discretionary judgment within reasonable limits is not punished.
+
+18
+00:01:46,583 --> 00:01:50,750
+So a verdict overturned on appeal is not, by itself, a crime.
+
+19
+00:01:50,750 --> 00:01:53,583
+Here are some made-up examples to help.
+
+20
+00:01:53,583 --> 00:02:01,875
+If a judge departs from precedent but explains why in detail, that is likely to count as reasonable discretion.
+
+21
+00:02:01,875 --> 00:02:09,375
+If an investigator files evidence he knows is forged in order to convict someone, that comes close to this crime.
+
+22
+00:02:09,375 --> 00:02:16,708
+Simply believing one witness over another is unlikely to be punished. That kind of dispute belongs on appeal.
+
+23
+00:02:16,708 --> 00:02:21,375
+Korea already had crimes of neglect of duty and abuse of power.
+
+24
+00:02:21,375 --> 00:02:28,958
+Abuse of power covers officials who force people to do things they need not do, or block their rights.
+
+25
+00:02:28,958 --> 00:02:33,708
+Supporters say it could not reach the content of a verdict or an indictment.
+
+26
+00:02:33,708 --> 00:02:39,291
+Some critics answer that abuse of power already exists, so a new law is unnecessary.
+
+27
+00:02:39,291 --> 00:02:44,291
+The ruling Democratic Party pushed it as one of three judicial reform bills.
+
+28
+00:02:44,291 --> 00:02:51,291
+On February 25, just before the vote, the party amended the bill to ease constitutional concerns.
+
+29
+00:02:51,291 --> 00:02:57,333
+It limited the scope to criminal cases and added the exception for reasonable discretion.
+
+30
+00:02:57,333 --> 00:03:07,500
+On February 26 it passed with 163 votes in favor, 3 against and 4 abstentions, out of 170 present.
+
+31
+00:03:07,500 --> 00:03:13,208
+The opposition People Power Party filibustered, then boycotted the vote.
+
+32
+00:03:13,208 --> 00:03:17,791
+Within the Democratic Party, only lawmaker Kwak Sang-eon voted no.
+
+33
+00:03:17,791 --> 00:03:25,125
+Meanwhile lawmaker Kim Yong-min, who led the effort, objected that the narrower version blurred its purpose.
+
+34
+00:03:25,125 --> 00:03:30,500
+Their core point is that investigations and trials must carry responsibility too.
+
+35
+00:03:30,500 --> 00:03:34,375
+They often cite the 1989 beef tallow scandal.
+
+36
+00:03:34,375 --> 00:03:41,041
+Prosecutors jailed and charged food company officials for using inedible tallow in instant noodles.
+
+37
+00:03:41,041 --> 00:03:47,916
+In 1997 the Supreme Court confirmed their acquittal. By then the business had been badly hurt.
+
+38
+00:03:47,916 --> 00:03:51,458
+Supporters say no one answered for that investigation.
+
+39
+00:03:51,458 --> 00:03:58,750
+Discipline is only administrative and impeachment is hard, they argue, so criminal liability is needed.
+
+40
+00:03:58,750 --> 00:04:03,791
+Kim Yong-min has said the effect may be prevention rather than intimidation.
+
+41
+00:04:03,791 --> 00:04:08,541
+Critics start with Article 103 of the Constitution.
+
+42
+00:04:08,541 --> 00:04:14,666
+It says judges rule independently, by the Constitution, the law and their conscience.
+
+43
+00:04:14,666 --> 00:04:22,083
+If verdicts become targets of investigation, they fear judges will weigh the risk of complaints first.
+
+44
+00:04:22,083 --> 00:04:27,875
+They also call phrases such as "unfairly" and "reasonable limits" too vague.
+
+45
+00:04:27,875 --> 00:04:37,250
+The People Power Party calls it a shield for President Lee Jae-myung over his own cases. The Democratic Party says it is judicial reform.
+
+46
+00:04:37,250 --> 00:04:40,458
+The doubts do not come from one camp only.
+
+47
+00:04:40,458 --> 00:04:46,333
+The progressive civic group PSPD also asked for clearer wording and more deliberation.
+
+48
+00:04:46,333 --> 00:04:51,916
+By October 12, police had received 1,162 cases.
+
+49
+00:04:51,916 --> 00:04:57,333
+About a month in, the number of people accused stood at 276.
+
+50
+00:04:57,333 --> 00:05:00,083
+After that, the number climbed fast.
+
+51
+00:05:00,083 --> 00:05:04,208
+They named more than 14,800 people.
+
+52
+00:05:04,208 --> 00:05:13,166
+As of September 12, that included 734 judges, about 22.6 percent of all sitting judges.
+
+53
+00:05:13,166 --> 00:05:18,708
+The cases of 507 of those judges had already been closed.
+
+54
+00:05:18,708 --> 00:05:27,083
+At the same point, 3,971 police officers and 961 prosecutors had been accused.
+
+55
+00:05:27,083 --> 00:05:35,916
+Yet 58 percent of all those named were not judges, prosecutors or investigators, so the law never covered them.
+
+56
+00:05:35,916 --> 00:05:40,916
+In one case, a single person filed against some 800 people at once.
+
+57
+00:05:40,916 --> 00:05:45,333
+Consider cases reported by the Law Times, a Korean legal newspaper.
+
+58
+00:05:45,333 --> 00:05:51,375
+A fraud victim filed against the presiding judge because the defendant received a suspended sentence.
+
+59
+00:05:51,375 --> 00:05:58,041
+A plaintiff in a civil suit called it a corrupt deal when the judge told the other company to file its answer.
+
+60
+00:05:58,041 --> 00:06:03,125
+In political cases, complaints followed whichever side the ruling favored.
+
+61
+00:06:03,125 --> 00:06:10,625
+The judge who released former President Yoon Suk Yeol was accused, and so was the one who acquitted Seoul Mayor Oh Se-hoon.
+
+62
+00:06:10,625 --> 00:06:13,583
+So far, no one has been indicted.
+
+63
+00:06:13,583 --> 00:06:22,166
+Police closed 885 cases, 76 percent of the total, without sending them on for prosecution.
+
+64
+00:06:22,166 --> 00:06:29,083
+Prosecutors had handled 454 cases by October, and indictments stood at zero.
+
+65
+00:06:29,083 --> 00:06:31,833
+Even this number is read in two ways.
+
+66
+00:06:31,833 --> 00:06:35,791
+Critics say the law multiplies complaints and achieves nothing.
+
+67
+00:06:35,791 --> 00:06:40,416
+It can also be read as proof that the strict test protects honest rulings.
+
+68
+00:06:40,416 --> 00:06:45,541
+One thing is clear: being accused is not the same as being found guilty.
+
+69
+00:06:45,541 --> 00:06:50,166
+On day one, a lawyer filed a complaint against Chief Justice Jo Hee-de.
+
+70
+00:06:50,166 --> 00:06:59,333
+He claimed the court had not properly read 70,000 pages of records before sending Lee Jae-myung's election case back in May 2025.
+
+71
+00:06:59,333 --> 00:07:02,375
+Police dismissed the case on July 2.
+
+72
+00:07:02,375 --> 00:07:08,166
+The reason is the ban on retroactive punishment: the ruling came before the law existed.
+
+73
+00:07:08,166 --> 00:07:17,250
+Separately, the National Assembly impeached the chief justice on December 10, and the Constitutional Court is reviewing that case.
+
+74
+00:07:17,250 --> 00:07:22,125
+The court administration says more judges now want to avoid criminal benches.
+
+75
+00:07:22,125 --> 00:07:26,458
+In August it appointed 10 lawyers to support judges who are accused.
+
+76
+00:07:26,458 --> 00:07:32,291
+It is also considering false-accusation charges against malicious complainants.
+
+77
+00:07:32,291 --> 00:07:38,125
+Still, there are no official figures showing how much the law has delayed ordinary trials.
+
+78
+00:07:38,125 --> 00:07:44,750
+People can now ask the Constitutional Court whether a final verdict violated their basic rights.
+
+79
+00:07:44,750 --> 00:07:49,000
+Some had predicted as many as 15,000 filings a year.
+
+80
+00:07:49,000 --> 00:07:59,625
+In fact, 3,256 had arrived by December 21, and 2,985 were dismissed at the screening stage.
+
+81
+00:07:59,625 --> 00:08:05,250
+On December 23, the court overturned two Supreme Court decisions for the first time.
+
+82
+00:08:05,250 --> 00:08:11,000
+Supporters see a new door for justice. Critics call it a fourth trial in all but name.
+
+83
+00:08:11,000 --> 00:08:18,750
+The Supreme Court will also grow from 14 justices to 26, adding four a year from 2028.
+
+84
+00:08:18,750 --> 00:08:25,291
+Yes. Section 339 of the German Criminal Code carries one to five years in prison.
+
+85
+00:08:25,291 --> 00:08:32,958
+Germany's top criminal court punishes only a conscious and grave departure from the law, not a mere error.
+
+86
+00:08:32,958 --> 00:08:41,291
+In 2024 it upheld the conviction of a Weimar judge who had halted school mask rules: two years, suspended.
+
+87
+00:08:41,291 --> 00:08:50,208
+The often-cited Heck formula and the misuse fee of up to 2,600 euros actually apply to constitutional complaints.
+
+88
+00:08:50,208 --> 00:08:54,166
+They do not filter complaints about law distortion.
+
+89
+00:08:54,166 --> 00:08:58,791
+If you disagree with a verdict, look first at appeals and retrials.
+
+90
+00:08:58,791 --> 00:09:07,583
+Deadlines are short: 7 days for a criminal appeal, and 30 days after a final ruling for a constitutional complaint.
+
+91
+00:09:07,583 --> 00:09:13,708
+A law-distortion complaint makes sense only with concrete grounds, such as forged evidence.
+
+92
+00:09:13,708 --> 00:09:17,291
+Knowingly false complaints can themselves be punished.
+
+93
+00:09:17,291 --> 00:09:21,833
+Several constitutional challenges to the law itself have been filed.
+
+94
+00:09:21,833 --> 00:09:26,375
+Some want clearer wording. Others want repeal considered.
+
+95
+00:09:26,375 --> 00:09:31,375
+It also matters how fast investigators can screen out baseless complaints.
+
+96
+00:09:31,375 --> 00:09:37,125
+Above all, the first indictment and the first verdict will show where the line really is.
+
+97
+00:09:37,125 --> 00:09:39,708
+To sum up today's story.
+
+98
+00:09:39,708 --> 00:09:43,083
+The law punishes those who knowingly bend the law.
+
+99
+00:09:43,083 --> 00:09:49,041
+More than 14,800 people have been accused, but no one has been indicted.
+
+100
+00:09:49,041 --> 00:09:54,583
+Whether it brings accountability or a chill depends on how it is used from here.
+
+101
+00:09:54,583 --> 00:10:01,375
+When you read the news, keep three things apart: a complaint, an indictment and a conviction.
+
+102
+00:10:01,375 --> 00:10:06,208
+If this helped, please subscribe and like. Thank you for watching.
