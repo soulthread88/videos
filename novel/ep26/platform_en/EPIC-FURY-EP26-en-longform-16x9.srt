@@ -1,0 +1,663 @@
+1
+00:00:00,000 --> 00:00:05,412
+Epic Fury Episode 26, Two Hundred Eleven Seconds
+
+2
+00:00:05,412 --> 00:00:17,084
+Today, we sum up Epic Fury Episode 26, Two Hundred Eleven Seconds: the real situation on days twenty and twenty-one of the ceasefire, and the novel's scenes.
+
+3
+00:00:17,084 --> 00:00:28,012
+This video is a war novel inspired by the American and Israeli military campaign against Iran that began on February 28, 2026.
+
+4
+00:00:28,012 --> 00:00:36,012
+The first part covers the real situation confirmed by public reporting, and the second part is scenes invented by the author.
+
+5
+00:00:36,012 --> 00:00:45,500
+The characters, dialogue and classified documents in the novel are fiction, and have nothing to do with what real people actually said or did.
+
+6
+00:00:45,500 --> 00:00:48,628
+First, the real situation.
+
+7
+00:00:48,628 --> 00:00:57,396
+This episode covers April 27 and 28, 2026, days twenty and twenty-one of the ceasefire.
+
+8
+00:00:57,396 --> 00:01:10,292
+On April 27, the American naval blockade reached its fifteenth day, and the aircraft carrier USS George H W Bush continued flight operations in the Fifth Fleet area.
+
+9
+00:01:10,292 --> 00:01:23,332
+On April 28, the Marines of the 31st Marine Expeditionary Unit boarded and searched the merchant ship Blue Star 3, suspected of violating the blockade, and released it afterward.
+
+10
+00:01:23,332 --> 00:01:31,932
+A week after the ceasefire was extended without a deadline, no third contact between the United States and Iran had been scheduled.
+
+11
+00:01:31,932 --> 00:01:36,260
+Several real concepts lie behind this episode.
+
+12
+00:01:36,260 --> 00:01:45,484
+The most widely accepted principle on using artificial intelligence in weapons and surveillance systems is that a human must be in the loop.
+
+13
+00:01:45,484 --> 00:01:49,284
+The machine recommends, but a person decides.
+
+14
+00:01:49,284 --> 00:02:02,180
+The Pentagon's directive on autonomy in weapon systems, 3000.09, requires that commanders and operators be able to exercise appropriate levels of human judgment over the use of force.
+
+15
+00:02:02,180 --> 00:02:06,100
+But researchers warn of automation bias.
+
+16
+00:02:06,100 --> 00:02:16,284
+When a machine's recommendations have usually been right, time is short, and no reason to object appears on the screen, people lean toward pressing approve.
+
+17
+00:02:16,284 --> 00:02:27,020
+A prediction that comes true because it influences its own subject was named the self-fulfilling prophecy by the sociologist Robert Merton in 1948.
+
+18
+00:02:27,020 --> 00:02:36,748
+The drone flight and approval process in this episode are fiction, and there are no reports of any such flight over Iran on April 28.
+
+19
+00:02:36,748 --> 00:02:41,340
+That is the real situation confirmed by public reporting.
+
+20
+00:02:41,340 --> 00:02:44,324
+Now we move into the war novel.
+
+21
+00:02:44,324 --> 00:02:48,508
+This episode is titled Two Hundred Eleven Seconds.
+
+22
+00:02:48,508 --> 00:02:53,700
+At exactly six, a dot appears in the sky beyond the ridge.
+
+23
+00:02:53,700 --> 00:03:01,700
+No one said they would launch it, but someone signed for it, and the colonel on the mountain knows from a single number that it is not that person.
+
+24
+00:03:01,700 --> 00:03:04,996
+Item four of Monday morning's annex.
+
+25
+00:03:04,996 --> 00:03:09,108
+Second confirmation of receipt, source Zarrin.
+
+26
+00:03:09,108 --> 00:03:17,540
+April 28, four kilometers northeast of the earlier coordinates, identification signal two hundred eleven seconds.
+
+27
+00:03:17,540 --> 00:03:20,212
+Action recommended.
+
+28
+00:03:20,212 --> 00:03:24,348
+Leila Shirazi reads it beside her own draft.
+
+29
+00:03:24,348 --> 00:03:27,020
+Under review, gone.
+
+30
+00:03:27,020 --> 00:03:30,340
+Before any request for approval, gone.
+
+31
+00:03:30,340 --> 00:03:33,012
+Draft, gone.
+
+32
+00:03:33,012 --> 00:03:37,268
+In three days her intention had become a recommendation.
+
+33
+00:03:37,268 --> 00:03:40,756
+Sam Farrell finds the annex template.
+
+34
+00:03:40,756 --> 00:03:43,764
+Each item had four boxes.
+
+35
+00:03:43,764 --> 00:03:48,092
+Target, time, content, recommendation.
+
+36
+00:03:48,092 --> 00:03:53,596
+No box for confidence, none for basis, none for status.
+
+37
+00:03:53,596 --> 00:03:56,268
+No one had erased anything.
+
+38
+00:03:56,268 --> 00:03:59,036
+There was simply no container for it.
+
+39
+00:03:59,036 --> 00:04:04,252
+And twenty-nine minutes later, another block came through the same channel.
+
+40
+00:04:04,252 --> 00:04:07,068
+Tagged operator annotation.
+
+41
+00:04:07,068 --> 00:04:09,740
+The first in five months.
+
+42
+00:04:09,740 --> 00:04:14,020
+With no box to receive it, it fell into an archive.
+
+43
+00:04:14,020 --> 00:04:17,460
+Accounts that had read it: zero.
+
+44
+00:04:17,460 --> 00:04:20,156
+She had been looking for a face.
+
+45
+00:04:20,156 --> 00:04:22,828
+What Sam found was a table.
+
+46
+00:04:22,828 --> 00:04:28,164
+Evil settles into the boxes of a form before it ever shows a face.
+
+47
+00:04:28,164 --> 00:04:32,588
+Colonel Darius decides not to alter the logs.
+
+48
+00:04:32,588 --> 00:04:37,564
+He has also put away the road to a place where he would not have to submit them.
+
+49
+00:04:37,564 --> 00:04:41,772
+The one who leaves does not pay the price for those left behind.
+
+50
+00:04:41,772 --> 00:04:46,148
+Captain Farhan sets the original checklist on top.
+
+51
+00:04:46,148 --> 00:04:48,820
+Four hundred seventeen.
+
+52
+00:04:48,820 --> 00:04:53,172
+If asked, I will say the last digit on the counter was faint.
+
+53
+00:04:53,172 --> 00:04:59,109
+Misreading a faint number and miswriting it on purpose look the same on paper.
+
+54
+00:04:59,109 --> 00:05:03,197
+Choosing to misread, I will take that as mine too.
+
+55
+00:05:03,197 --> 00:05:06,685
+The colonel adds the March 30 log.
+
+56
+00:05:06,685 --> 00:05:11,997
+Decoy radar test emission, one hundred twenty-seven seconds.
+
+57
+00:05:11,997 --> 00:05:17,213
+He says, there is more you can hide by telling only the truth than I thought.
+
+58
+00:05:17,213 --> 00:05:20,029
+He volunteers for the night watch.
+
+59
+00:05:20,029 --> 00:05:23,325
+A sky empty for twenty days.
+
+60
+00:05:23,325 --> 00:05:28,421
+In thirty-one years, that was what he had been trying to protect all along.
+
+61
+00:05:28,421 --> 00:05:35,845
+At three in the morning, his brother, seventeen, appears in a dream and points at his wristwatch.
+
+62
+00:05:35,845 --> 00:05:38,517
+The numbers are blurred.
+
+63
+00:05:38,517 --> 00:05:43,373
+At 6:00:00, a dot appears beyond the northeast ridge.
+
+64
+00:05:43,373 --> 00:05:46,045
+Its transponder is on.
+
+65
+00:05:46,045 --> 00:05:48,717
+A civilian code.
+
+66
+00:05:48,717 --> 00:05:52,109
+Something loosens in the colonel's chest.
+
+67
+00:05:52,109 --> 00:05:54,781
+So you came.
+
+68
+00:05:54,781 --> 00:05:57,453
+After twenty-seven days.
+
+69
+00:05:57,453 --> 00:06:03,173
+On this very morning, when at noon he must stand before the lieutenant colonel.
+
+70
+00:06:03,173 --> 00:06:06,421
+The watch officer reads the seconds.
+
+71
+00:06:06,421 --> 00:06:09,093
+One hundred twenty.
+
+72
+00:06:09,093 --> 00:06:11,765
+One hundred twenty-seven.
+
+73
+00:06:11,765 --> 00:06:14,437
+The dot does not go out.
+
+74
+00:06:14,437 --> 00:06:17,109
+One hundred fifty.
+
+75
+00:06:17,109 --> 00:06:19,781
+One hundred eighty.
+
+76
+00:06:19,781 --> 00:06:22,453
+Two hundred eleven.
+
+77
+00:06:22,453 --> 00:06:24,093
+Off.
+
+78
+00:06:24,093 --> 00:06:27,125
+Two hundred eleven meant nothing to him.
+
+79
+00:06:27,125 --> 00:06:30,661
+The grammar was right, but it had no meaning.
+
+80
+00:06:30,661 --> 00:06:35,685
+Like someone reciting a foreign language by sound alone.
+
+81
+00:06:35,685 --> 00:06:38,525
+He says, write it as seen.
+
+82
+00:06:38,525 --> 00:06:41,197
+Do not add a single word.
+
+83
+00:06:41,197 --> 00:06:45,861
+Then, leaning against the cold wall of the corridor, he thinks.
+
+84
+00:06:45,861 --> 00:06:48,533
+That is not that person.
+
+85
+00:06:48,533 --> 00:06:51,541
+Then, was the last one that person?
+
+86
+00:06:51,541 --> 00:06:56,229
+Leila, Sam and the chief stand before the same screen.
+
+87
+00:06:56,229 --> 00:07:00,773
+At 02:30:00 Zulu, the dot appears.
+
+88
+00:07:00,773 --> 00:07:03,445
+She filed no request.
+
+89
+00:07:03,445 --> 00:07:06,141
+That sky was supposed to be empty.
+
+90
+00:07:06,141 --> 00:07:11,885
+For three minutes and thirty-one seconds she thinks only one thing.
+
+91
+00:07:11,885 --> 00:07:14,557
+Don't shoot.
+
+92
+00:07:14,557 --> 00:07:20,109
+Two hundred eleven seconds, the transponder goes off, and no one fires.
+
+93
+00:07:20,109 --> 00:07:22,781
+Sam finds the record.
+
+94
+00:07:22,781 --> 00:07:26,005
+Requester: auto-generated.
+
+95
+00:07:26,005 --> 00:07:30,093
+Reference: the National Security Council annex.
+
+96
+00:07:30,093 --> 00:07:35,789
+The April 1 mission was linked as precedent, so it was classed as routine.
+
+97
+00:07:35,789 --> 00:07:39,469
+Approved by the duty officer, a major.
+
+98
+00:07:39,469 --> 00:07:42,573
+Six minutes from receipt to approval.
+
+99
+00:07:42,573 --> 00:07:46,445
+The approval screen he saw had five lines.
+
+100
+00:07:46,445 --> 00:07:51,997
+Target, time, content, reference, precedent exists.
+
+101
+00:07:51,997 --> 00:07:57,477
+No word of draft, no zero point three four, no operator note.
+
+102
+00:07:57,477 --> 00:08:03,917
+A system where diligence replaces judgment had done wrong without anyone being evil.
+
+103
+00:08:03,917 --> 00:08:07,213
+The chief says, the rules were followed.
+
+104
+00:08:07,213 --> 00:08:09,885
+A human was in the loop.
+
+105
+00:08:09,885 --> 00:08:12,557
+For six minutes.
+
+106
+00:08:12,557 --> 00:08:17,629
+He prints six pages, including the note pulled from the archive.
+
+107
+00:08:17,629 --> 00:08:20,301
+This is not a forecast.
+
+108
+00:08:20,301 --> 00:08:22,973
+Do not schedule against it.
+
+109
+00:08:22,973 --> 00:08:25,957
+She says, this person is on our side.
+
+110
+00:08:25,957 --> 00:08:28,629
+Whoever they are.
+
+111
+00:08:28,629 --> 00:08:33,029
+At eight in the morning, the inspector general's office opens.
+
+112
+00:08:33,029 --> 00:08:38,917
+At 11:30, Kang Yujin sits before the screen hoping nothing will happen.
+
+113
+00:08:38,917 --> 00:08:41,901
+It was zero point three four.
+
+114
+00:08:41,901 --> 00:08:46,733
+To be an honest number, it had to be wrong two times in three.
+
+115
+00:08:46,733 --> 00:08:50,509
+At 11:34, lines appear.
+
+116
+00:08:50,509 --> 00:08:56,709
+Interval two hundred eleven, source airborne, matching the April 25 output.
+
+117
+00:08:56,709 --> 00:08:59,381
+Then the next line.
+
+118
+00:08:59,381 --> 00:09:05,077
+Basis: intention stated in a draft, one realization in one.
+
+119
+00:09:05,077 --> 00:09:09,909
+Revised from zero point three four to zero point seven one.
+
+120
+00:09:09,909 --> 00:09:12,677
+It was not faulty reasoning.
+
+121
+00:09:12,677 --> 00:09:16,429
+In the world the model saw, it was true.
+
+122
+00:09:16,429 --> 00:09:19,893
+The model just did not know why it had come true.
+
+123
+00:09:19,893 --> 00:09:22,565
+Because it had said so.
+
+124
+00:09:22,565 --> 00:09:25,237
+It was a closed loop.
+
+125
+00:09:25,237 --> 00:09:32,949
+With each turn the model grows more certain, and what it says more strongly is more easily carried out.
+
+126
+00:09:32,949 --> 00:09:37,685
+When prophecy gains power, prophecy becomes command.
+
+127
+00:09:37,685 --> 00:09:40,453
+Moving the target toward the arrow.
+
+128
+00:09:40,453 --> 00:09:46,677
+In a corner of the operations screen is a button she has not pressed in three months.
+
+129
+00:09:46,677 --> 00:09:49,349
+Suspend outbound.
+
+130
+00:09:49,349 --> 00:09:52,021
+She rests her hand on it.
+
+131
+00:09:52,021 --> 00:09:54,693
+She does not press it.
+
+132
+00:09:54,693 --> 00:09:57,366
+Not yet.
+
+133
+00:09:57,366 --> 00:10:00,854
+She was afraid of what pressing it would reveal.
+
+134
+00:10:00,854 --> 00:10:05,302
+Who would call from the other side, and who on this side would answer.
+
+135
+00:10:05,302 --> 00:10:08,790
+Now for some frequently asked questions.
+
+136
+00:10:08,790 --> 00:10:13,718
+Does Epic Fury Episode 26 cover real events?
+
+137
+00:10:13,718 --> 00:10:20,854
+The continuing blockade and the boarding of the Blue Star 3 are facts confirmed by public reporting.
+
+138
+00:10:20,854 --> 00:10:32,766
+The April 28 drone flight, the re-tasking request and the duty officer's approval are the author's invention, and there are no reports of any such flight over Iran that day.
+
+139
+00:10:32,766 --> 00:10:35,990
+What period does this episode cover?
+
+140
+00:10:35,990 --> 00:10:45,622
+April 27 and 28, 2026, days twenty and twenty-one of the ceasefire, and days fifty-nine and sixty of the war.
+
+141
+00:10:45,622 --> 00:10:48,558
+What happened to the Blue Star 3?
+
+142
+00:10:48,558 --> 00:10:59,534
+Marines of the 31st Marine Expeditionary Unit boarded and searched it on April 28, on suspicion of violating the blockade, then released it.
+
+143
+00:10:59,534 --> 00:11:02,734
+What is the human in the loop principle?
+
+144
+00:11:02,734 --> 00:11:09,366
+A design principle that places a human approval step in an automated system's decision process.
+
+145
+00:11:09,366 --> 00:11:13,166
+The machine recommends, but a person decides.
+
+146
+00:11:13,166 --> 00:11:18,502
+What does Pentagon directive 3000.09 require?
+
+147
+00:11:18,502 --> 00:11:28,110
+It requires that commanders and operators of autonomous weapon systems be able to exercise appropriate levels of human judgment over the use of force.
+
+148
+00:11:28,110 --> 00:11:30,782
+What is automation bias?
+
+149
+00:11:30,782 --> 00:11:37,414
+The tendency of people to trust and follow an automated system's recommendations too much.
+
+150
+00:11:37,414 --> 00:11:44,166
+It grows when time pressure is high and contrary information is absent from the screen.
+
+151
+00:11:44,166 --> 00:11:47,462
+What is a self-fulfilling prophecy?
+
+152
+00:11:47,462 --> 00:11:53,854
+It is a prediction that comes true because, once known, it changes people's behavior.
+
+153
+00:11:53,854 --> 00:11:58,878
+The sociologist Robert Merton named it in 1948.
+
+154
+00:11:58,878 --> 00:12:01,550
+What is Mount Damavand?
+
+155
+00:12:01,550 --> 00:12:09,358
+The highest peak of the Alborz range, northeast of Tehran, around five thousand six hundred meters high.
+
+156
+00:12:09,358 --> 00:12:14,070
+The coordinates and battery positions in the story are fiction.
+
+157
+00:12:14,070 --> 00:12:16,742
+Who appears in this episode?
+
+158
+00:12:16,742 --> 00:12:24,670
+Leila Shirazi, Sam Farrell and the chief, Colonel Darius and Captain Farhan, and Kang Yujin.
+
+159
+00:12:24,670 --> 00:12:28,038
+All of them are fictional characters.
+
+160
+00:12:28,038 --> 00:12:30,710
+What happens in the next episode?
+
+161
+00:12:30,710 --> 00:12:37,822
+In Episode 27, the chief knocks on the door of the inspector general's office with six sheets of paper.
+
+162
+00:12:37,822 --> 00:12:42,870
+And the researcher in Seoul must decide before 11:50 at night.
+
+163
+00:12:42,870 --> 00:12:45,542
+Will she press it?
+
+164
+00:12:45,542 --> 00:12:48,214
+To sum up today.
+
+165
+00:12:48,214 --> 00:12:57,174
+The blockade continued into its fifteenth day, and a week after the ceasefire extension, no third contact had been scheduled.
+
+166
+00:12:57,174 --> 00:13:10,221
+The novel follows a form with only four boxes, two hundred eleven seconds with no meaning, a six-minute signature, and a model that revised zero point three four to zero point seven one.
